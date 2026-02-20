@@ -1,0 +1,126 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "white"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "orange"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "magenta"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "light_blue"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "yellow"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "lime"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "pink"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "gray"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "light_gray"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "cyan"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "purple"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "blue"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "brown"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "green"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "red"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"color": "black"
+		},
+		"Name": "spectrum:crystallarieum"
+	},
+	{
+		"Name": "spectrum:crystallarieum"
+	}
+]

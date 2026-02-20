@@ -1,0 +1,2022 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6__quantum_age"
+	group: "26FEA8AAF7528ED3"
+	icon: "modern_industrialization:quantum_circuit"
+	id: "0E3388F02406CCAF"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6CD8A3092DDAC055"
+				"598DBC20FB201711"
+			]
+			description: ["The &aPlasma Turbine&f can turn &eHelium Plasma&f into EU, at the rate of &d100kEU per mB&r. Its maximum production rate is roughly &21M EU/t&r!"]
+			icon: "modern_industrialization:plasma_turbine"
+			id: "18765B0B6FE4E653"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1E7D3D510E4C4CDE"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "2E7BA5A66D30D996"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "6936591C48D5F069"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0C519A64F3D02DAF"
+					item: "modern_industrialization:plasma_turbine"
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "6319C27B8BBCC8BE"
+					item: "modern_industrialization:plasma_handling_iridium_machine_casing"
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "61FCCBFE765C0C9F"
+					item: "modern_industrialization:iridium_machine_casing_pipe"
+					type: "item"
+				}
+				{
+					id: "0DAF0F002AA82CA4"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:energy_output_hatch"
+						}
+					}
+					title: "Any Energy Output Hatch"
+					type: "item"
+				}
+				{
+					id: "4A6B167539EAF884"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:fluid_input_hatch"
+						}
+					}
+					title: "Any Fluid Input Hatch"
+					type: "item"
+				}
+			]
+			x: 6.699999999999967d
+			y: -2.6952380952381247d
+		}
+		{
+			dependencies: ["5AAA77D3A2DCD656"]
+			description: [
+				"The &aFusion Reactor&f is the ultimate energy source! It can combine &bDeuterium&f, &cTritium&f ,and/or &aHelium-3&f into &eHelium Plasma&f, the most powerful fuel in the game! However, it requires a large amount of energy to ignite the reaction."
+				""
+				"The &aFusion Reactor&f is also the way you will be generating &0Neutronium&f."
+			]
+			icon: "modern_industrialization:fusion_reactor"
+			id: "6CD8A3092DDAC055"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6EBA7D1D378F409C"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "3DECF0F1B89C7108"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "3CA8CCC045C90BA1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			subtitle: "The power of a star in the palm of your hand"
+			tasks: [
+				{
+					id: "3E34FF524BAF3AD0"
+					item: "modern_industrialization:fusion_reactor"
+					type: "item"
+				}
+				{
+					count: 198L
+					id: "7BD9A95E03081C2E"
+					item: "modern_industrialization:highly_advanced_machine_hull"
+					type: "item"
+				}
+				{
+					count: 40L
+					id: "5AB77EE9B0BBFAE7"
+					item: "modern_industrialization:fusion_chamber"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2EE89DD03842BD06"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:fluid_input_hatch"
+						}
+					}
+					title: "Any 2x Fluid Input Hatch"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "747A45BE0603F600"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:fluid_output_hatch"
+						}
+					}
+					title: "Any 2x Fluid Output Hatch"
+					type: "item"
+				}
+				{
+					id: "227C74C617BC0803"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:energy_input_hatch"
+						}
+					}
+					title: "Any Energy Input Hatch"
+					type: "item"
+				}
+			]
+			title: "The Fusion Reactor"
+			x: 5.25d
+			y: -3.75d
+		}
+		{
+			dependencies: ["10943911EAB7196F"]
+			description: [
+				"The &aQuantum Tank&f is the highest tier tank offered by &eMI&r. It can store an absolutely absurd &62.14 billion buckets of fluid&r."
+				""
+				"&oFilling it would be an achievement&r."
+			]
+			id: "7F499A3A91F4AC6D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "24B607F4E6D02E5B"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "452F1699382F1ED8"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "7B65014F25C70B2C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "1C2DEE6D23BE5CA1"
+				item: "modern_industrialization:quantum_tank"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["10943911EAB7196F"]
+			description: ["The &aQuantum Barrel&f is the biggest barrel available in &eMI&r. It can store &62.14 billion stacks of a single item&r. "]
+			id: "7D17913DECB347F1"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4EA41DC666E3A3AD"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "54983B92E10EE439"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "03B6711A87DD917D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "1DE9A31A935B6B9C"
+				item: "modern_industrialization:quantum_barrel"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"3E139335E6F04C69"
+				"5E0967F2B54D6B34"
+			]
+			description: [
+				"With &a100 mB&r of liquid &dUU-Matter&f, the &eReplicator&r can &dduplicate &o(almost)&r any item in the game."
+				""
+				"While this might seem like the end, &cit is not&r. With &3complete molecular rearrangement&r at your fingertips, it's time to make a ton of &dUU-Matter&f and get the materials needed to make the &dcreative items&r."
+			]
+			id: "4FD7572FC6CC4140"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "36DF2B35FBD47040"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "12919A54C37BC9FA"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "16A16F9FD0162921"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			subtitle: "Legal Duping"
+			tasks: [{
+				id: "3993E47E456846A3"
+				item: "modern_industrialization:replicator"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2FDA67B4920D335D"]
+			description: ["A single &aSuperconductor Storage Unit&f can hold an absolute insane &e768 billion EU&r."]
+			id: "0448EA623C79DA7B"
+			rewards: [
+				{
+					count: 5
+					id: "5362783891123BD4"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "4BC1F9A15264C8B7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "21D27E8CDBD9B3E6"
+					table_id: 1098950661447874341L
+					type: "choice"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "4445EC251C8C0248"
+				item: "modern_industrialization:superconductor_storage_unit"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"23D9328B5F627E65"
+				"10943911EAB7196F"
+			]
+			description: ["The &5Quantum Upgrade&f is the &ehighest tier upgrade available in MI&r. It allows for a &a1 Billion EU overclock on any machine it is in&r. &oWhether or not you can produce that much power is a better question...&r"]
+			id: "3E139335E6F04C69"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "148180724BB7B421"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "78648EC108B53E12"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "2B55545D0BE189A9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "6DF16E37BD8E4BD3"
+				item: "modern_industrialization:quantum_upgrade"
+				type: "item"
+			}]
+			x: 11.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"50D18ACF6401C05D"
+				"78E1B9C83BB915D4"
+				"1E525921822F56AC"
+			]
+			description: ["By blasting an &aUltradense Metal Ball&f with more energy than several times our &dentire sun&r we can create a single &5Singularity&f, a &3black-hole you can somehow hold in your hands...&r"]
+			id: "10943911EAB7196F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "60B6C2A5A5244F48"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "70EFBD2C246F3988"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "1C4C2548A27E6A00"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			subtitle: "Pocket-size blackhole "
+			tasks: [{
+				id: "10057B6A9C68E33C"
+				item: "modern_industrialization:singularity"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3E139335E6F04C69"]
+			description: [
+				"The &dInfinity Sword&f is the most powerful sword in the entire game. It will &cinstantly kill&r anything you hit with it (this includes your friends)."
+				""
+				"Still not as cool as the &aSword of the Cosmos&f..."
+			]
+			id: "152140F96FA2944E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3E0BB269364FEE36"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "63E24B82FD038EC7"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "6727F2289F2D7F12"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			subtitle: "A sword to end all swords"
+			tasks: [{
+				id: "2984BF4A049BC986"
+				item: "modern_industrialization:quantum_sword"
+				type: "item"
+			}]
+			title: "Infinity Sword"
+			x: 12.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3E139335E6F04C69"]
+			description: [
+				"The &dInfinity Suit&f is an empowered suit of armor that's the most powerful armor in the game. &cYou don't take damage while wearing the entire suit&r and you have &6creative-flight&r similar to the &dGravichestplate&f."
+				""
+				"Each piece &aindividually adds a 25% chance to not take damage&f, with full protection when wearing the entire set."
+				""
+				"&oHonestly, I liked the Quantum Suit more...&r (Hopefully this armor gets improved in a &6future MI update&r)"
+			]
+			id: "1E378F2F641048F1"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3D71CB1C461F3C07"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "4121796A6B2060AC"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "265288BADB0D7BBA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			subtitle: "Basically creative mode"
+			tasks: [
+				{
+					id: "644C2DCB1D55C7E8"
+					item: "modern_industrialization:quantum_helmet"
+					type: "item"
+				}
+				{
+					id: "55E6C1C7A57FE87F"
+					item: "modern_industrialization:quantum_chestplate"
+					type: "item"
+				}
+				{
+					id: "45C3F6978CECD834"
+					item: "modern_industrialization:quantum_leggings"
+					type: "item"
+				}
+				{
+					id: "0CE944469E1D99E4"
+					item: "modern_industrialization:quantum_boots"
+					type: "item"
+				}
+			]
+			title: "The Infinity Suit"
+			x: 12.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["10943911EAB7196F"]
+			description: [
+				"With a suitable &eElectrolyzer&f setup and a &5Singularity&f, large amounts of energy can be turned through Quantum Hawking Radiation, into a liquid form of &dUU Matter&f."
+				""
+				"For those of you looking ahead or digging deep into &dREI&f, you might have already realized you could accelerate the process of making this fluid by electrolyzing solid &dUU-Matter&f."
+			]
+			id: "5E0967F2B54D6B34"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3ADA74082BA930FD"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "2097275DD26230F6"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "31672B39836E757E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "633737ED60FC7421"
+				item: "modern_industrialization:uu_matter_bucket"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["23D9328B5F627E65"]
+			description: [
+				"Welcome to &eChapter 6&f."
+				""
+				"With the secrets of &dquantum computing realized&r, you can now work towards &asome extremely advanced machinery and sciences&r."
+				""
+				"Note: This chapter is full of &chard automation challenges&r and quite intriguing because there are a lot of weird automation setups will be required. Use ALL the mods you learned on the path you played."
+				""
+				"Some of the recipes were inspired by some of the hardest modpacks ever made. So, probably your best bet will be your creativity to design your own solutions to automation."
+			]
+			icon: "techreborn:computer_cube"
+			id: "2FDA67B4920D335D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1A17418A6F1942F3"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "597A872F109AFC74"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "6B85576DCF205C69"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				id: "658A5CFBE21AA05A"
+				item: "modern_industrialization:quantum_circuit"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["749706855FC1B601"]
+			description: ["The &dCreative Motor&f can &aprovide an unlimited and configurable amount&r of rotational force for &eCreate&f."]
+			id: "576E585F8DFC7073"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "644CBDC5B062FD20"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "0AE562E70C416D7D"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "459A0CBFF1E32F46"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "13FF5B9632CF71F1"
+				item: "create:creative_motor"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"208D9031D68CE1AB"
+				"3DDD69F79F436684"
+				"1BE7697603B3C94F"
+				"576E585F8DFC7073"
+				"152140F96FA2944E"
+				"1E378F2F641048F1"
+			]
+			description: [
+				"&lI believe a congratulations is in order. You've done it! You've reached the end of &bElerion: Blood 'N' Steel&f. With the &dCreative Worldshaper&f you can rearrange the world into whatever you see fit. "
+				""
+				"&l&nThanks for playing!"
+			]
+			id: "1EE269859E6DD37B"
+			rewards: [{
+				id: "724B6C8BC92E1B54"
+				item: {
+					Count: 1b
+					id: "minecraft:dirt"
+					tag: {
+						RepairCost: 0
+						display: {
+							Name: "{\"text\":\"Are you sure about that?\"}"
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 3.0d
+			subtitle: "The World is Yours"
+			tasks: [{
+				id: "7A9A9CC7B61F520A"
+				item: "create:handheld_worldshaper"
+				type: "item"
+			}]
+			title: "The Creative Worldshaper"
+			x: 18.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["749706855FC1B601"]
+			description: [
+				"The &dCreative Tank&f can store an &ainfinite amount of any fluid placed inside&r."
+				""
+				"The &aQuantum Tank&f is blacklisted from the &bReplicator&f, so you'll need to make a bunch of them by replicating its components."
+				""
+				"&cNote&r: You can clear the fluid in the &dCreative Tank&r by placing it into an empty crafting grid."
+			]
+			id: "3DDD69F79F436684"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "106D0FE824D246CC"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "1B488D9C9EED1E73"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "1EF04ED71E7D3CE1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "78F18B3BBAA3C573"
+				item: "modern_industrialization:creative_tank"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["749706855FC1B601"]
+			description: [
+				"The &dCreative Barrel&f stores infinite amounts of whatever item is placed inside."
+				""
+				"The &aQuantum Barrel&f is blacklisted from the &bReplicator&f, so you'll need to make a bunch of them by replicating its components."
+				""
+				"&cWarning&r: You cannot break the &dCreative Barrel&r with a pickaxe, use the &eModern Industrialization Wrench&r!"
+				""
+				"You can &dclear the item&r by placing the &dCreative Barrel&r into an empty crafting grid."
+			]
+			id: "1BE7697603B3C94F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "037BD2A3FE09487A"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "0CFBC49887E468E4"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "755D9B056924F730"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			subtitle: "Non-euclidean!"
+			tasks: [{
+				id: "238DC19F04500FAA"
+				item: "modern_industrialization:creative_barrel"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["749706855FC1B601"]
+			description: ["The &dCreative Storage Unit&f is an infinite source of power. Any tier of cable can be connected to it."]
+			id: "208D9031D68CE1AB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "09EE1D106A47DA70"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "10F673FCC34EB7ED"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "7387F9BCDE00EF9C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			subtitle: "UNLIMITED POWER"
+			tasks: [{
+				id: "50A838B28E13936D"
+				item: "modern_industrialization:creative_storage_unit"
+				type: "item"
+			}]
+			x: 15.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6CD8A3092DDAC055"]
+			description: ["&eHelium Plasma&f is a super heated state of &6Helium&f that can be used to power a &aPlasma Turbine&f or used in the production of &0Neutronium&f."]
+			id: "598DBC20FB201711"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "529271774DAD785A"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "507B03942117A6E9"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "5D8C6BF3B7EBC44F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "2FB04878432C0350"
+				item: "modern_industrialization:helium_plasma_bucket"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["598DBC20FB201711"]
+			description: [
+				"Combining super heated &eHelium Plasma&f with &aDeuterium&f in a &bFusion Reactor&f will cause some of the atoms to shred their neutrons into a &0Neutronium plasma&f. &o(I'm not a scientist, and I made this process up)&r"
+				""
+				"&0Neutronium&f takes a long time to process, but with it you can finally look to create endgame items! Perhaps it would be a &egood idea&r to setup the &anext multiblocks&r while you wait for it to process?"
+			]
+			id: "1E525921822F56AC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "16A7FE77056A0991"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "58310EC855C65876"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "049A8273744CBCBF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			subtitle: "Theoretical Science!"
+			tasks: [{
+				id: "409B2DD4E247D7BE"
+				item: "modern_industrialization:neutronium_bucket"
+				type: "item"
+			}]
+			x: 8.128571428571405d
+			y: -3.6952380952381247d
+		}
+		{
+			dependencies: ["3C38E4E38D595A8C"]
+			description: ["Nuking the &aCore Fragments&r from your &eCore Mining Drill&r with &5Tungstensteel&r and &dEnderium&r will create an &aUltradense Metal Ball&r. These will be the catalyst for your &dSingularities&r."]
+			id: "4A2F6AA833C88B7C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4E810192B4DD9490"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "2061377DEEB0B599"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "0FA9FFA69441EE82"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "1D3EDD75EC203C8F"
+				item: "modern_industrialization:ultradense_metal_ball"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4A2F6AA833C88B7C"]
+			description: [
+				"This &aimmense multiblock&r is the final key to unlocking the creation of &dSingularities&r. It's both &2extremely large&r and &3extremely expensive&r. Fully constructing this is a &atrue test of your factory's power&r. At this point you should be &5extensively overclocking machines&r and everything should be running smoothly to create all you will need for this."
+				""
+				"Also knowing the &amodded MC community&r, a lot of you will think to AFK and wait for materials to process, but rather you &dshould be focusing on increasing your production and ironing out bottlenecks&r."
+			]
+			icon: "modern_industrialization:singularity_forge"
+			id: "78E1B9C83BB915D4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "17DD4D02BADB0B64"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "5E8BA448E3A1AE57"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "392492E8BC8A5BD0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			subtitle: "That's a mouthful"
+			tasks: [
+				{
+					id: "79A6BC385587A982"
+					item: "modern_industrialization:singularity_forge"
+					type: "item"
+				}
+				{
+					count: 361L
+					id: "39C5F46FEE1E0D5D"
+					item: "modern_industrialization:plasma_handling_iridium_machine_casing"
+					type: "item"
+				}
+				{
+					count: 42L
+					id: "14B51507DBA6CE85"
+					item: "ad_astra:glowing_calorite_pillar"
+					type: "item"
+				}
+				{
+					count: 30L
+					id: "76410D27E67E4546"
+					item: "modern_industrialization:calorite_machine_casing"
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "1BC8CE204275D2EB"
+					item: "modern_industrialization:superconductor_coil"
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "6DC451BC4AF4CB75"
+					item: "modern_industrialization:iridium_machine_casing_pipe"
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "00D2FEEDE5A53675"
+					item: "chisel:llama/purple_wool"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "1AAA7DD826C8E2E0"
+					item: "byg:cryptic_end_rod"
+					type: "item"
+				}
+				{
+					id: "545E6D4D9A879F74"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:item_input_hatch"
+						}
+					}
+					title: "Any Item Input Hatch"
+					type: "item"
+				}
+				{
+					id: "3767DB05B2FC7424"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:item_output_hatch"
+						}
+					}
+					title: "Any Item Output Hatch"
+					type: "item"
+				}
+				{
+					id: "26627FABA88E6E0F"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:fluid_input_hatch"
+						}
+					}
+					title: "Any Fluid Input Hatch"
+					type: "item"
+				}
+				{
+					id: "33874037A301C524"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:energy_input_hatch"
+						}
+					}
+					title: "Any Energy Input Hatch"
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["5AAA77D3A2DCD656"]
+			description: [
+				"This behemoth of a &dmultiblock&r is a drill that is able to &adig even further down&r into the planet than the regular quarries you've made up until now. The &2Core Mining Drill&r uses &3Desh Drills&r and &eDrilling Fluid&r to produce &6Core Fragments&r and &aCore Slurry&r. "
+				""
+				"You'll definitely want to use the &6MI Wrench&r multiblock preview feature for building this."
+			]
+			icon: "modern_industrialization:core_drill"
+			id: "500F9FE708EE8F1C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5E9A5138041862A1"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "1EFA48ACEADE2C7C"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "033CE2E0C03013F0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			subtitle: "To the center of the Earth"
+			tasks: [
+				{
+					id: "38E32704DF947DF7"
+					item: "modern_industrialization:core_drill"
+					type: "item"
+				}
+				{
+					count: 92L
+					id: "15C44D80F5C556C3"
+					item: "modern_industrialization:clean_stainless_steel_machine_casing"
+					type: "item"
+				}
+				{
+					count: 80L
+					id: "31D7891360DD61F8"
+					item: "ad_astra:desh_pillar"
+					type: "item"
+				}
+				{
+					count: 46L
+					id: "3A482B3C209235E0"
+					item: "ad_astra:desh_block"
+					type: "item"
+				}
+				{
+					count: 36L
+					id: "2DBE2FEE7EC1B878"
+					item: "modern_industrialization:calorite_machine_casing"
+					type: "item"
+				}
+				{
+					count: 36L
+					id: "25751857956305C4"
+					item: "ad_astra:glowing_iron_pillar"
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "615422D7B1B5CEA7"
+					item: "ad_astra:glowing_ostrum_pillar"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "68D73133867749ED"
+					item: "modern_industrialization:calorite_machine_casing_pipe"
+					type: "item"
+				}
+				{
+					id: "779FFA73035080EF"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:item_input_hatch"
+						}
+					}
+					title: "Any Item Input Hatch"
+					type: "item"
+				}
+				{
+					id: "39E6FDBA5857B148"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:item_output_hatch"
+						}
+					}
+					title: "Any Item Output Hatch"
+					type: "item"
+				}
+				{
+					id: "185F55556ABC98C4"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:fluid_input_hatch"
+						}
+					}
+					title: "Any Fluid Input Hatch"
+					type: "item"
+				}
+				{
+					id: "4F3BE0E97513F965"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:fluid_output_hatch"
+						}
+					}
+					title: "Any Fluid Output Hatch"
+					type: "item"
+				}
+				{
+					id: "494ED9C78365AA3F"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "kubejs:energy_input_hatch"
+						}
+					}
+					title: "Any Energy Input Hatch"
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: -5.25d
+		}
+		{
+			dependencies: ["500F9FE708EE8F1C"]
+			description: ["&6Core Fragments&r are an extremely dense and hot material that are a key component to creating &dUltradense Metal Balls&r."]
+			id: "3C38E4E38D595A8C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6A8B55C5AEF9BF44"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "74E630547139F54A"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "4494E2C69AE9777F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "5E59379738E1AE81"
+				item: "kubejs:core_fragment"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["500F9FE708EE8F1C"]
+			description: ["&aCore Slurry&r is a byproduct of the &eCore Mining Drill&r that can be &3centrifuged&r to obtain bits of &6platinum&r, &dtungsten&r, &5titanium&r, and &2iridium&r."]
+			id: "790924652E61D23D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "182DFD0630C0DB33"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "41AA409AB9A86BB9"
+					item: "kubejs:coin_mythic"
+					type: "item"
+				}
+				{
+					id: "28ABE207C3D10428"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "5104EE527A6A7853"
+				item: "modern_industrialization:core_slurry_bucket"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2FDA67B4920D335D"]
+			description: [
+				"It dissolves, it evolves and makes the items dissapear."
+				""
+				"It allows to dissolve any items to it chemical compounds, that's it."
+			]
+			id: "26482F73059D17A3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67BA882961603CFB"
+				table_id: 1098950661447874341L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "6A8E489A0DC67341"
+				item: "alchemistry:dissolver"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["12C3EF2A80E1A0EC"]
+			description: ["&eCombiner&r combines different chemical components into other chemical components."]
+			id: "6608363DDDA14CBC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "290BE1C6F5E25B8D"
+				table_id: 1098950661447874341L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "43B0E876965C14D0"
+				item: "alchemistry:combiner"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["035F1EABD0BDB02A"]
+			description: [
+				"&6!WIP! Will be introduced properly in 0.9.6.&r"
+				""
+				"Fission Reactor quest. No info for now."
+			]
+			id: "582A8F95B1A9742D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "613B625AF01897B9"
+					table_id: 1415984687807285627L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "329936D87C81C174"
+					table_id: 4105254141913357569L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7E1A6C6045C7D3D1"
+					item: "alchemistry:fission_chamber_controller"
+					type: "item"
+				}
+				{
+					id: "2F2FB904F3543091"
+					item: "alchemistry:fission_core"
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["598D2BB093FAA95E"]
+			description: [
+				"&6!WIP! Will be introduced properly in 0.9.6.&r"
+				""
+				"Fusion Reactor quest. No info for now."
+			]
+			id: "2B27E058978770BF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "44B1E7874F973512"
+				table_id: 1415984687807285627L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "7982526051C5C375"
+					item: "alchemistry:fusion_chamber_controller"
+					type: "item"
+				}
+				{
+					id: "6625E1F7FA82B480"
+					item: "alchemistry:fusion_core"
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["12C3EF2A80E1A0EC"]
+			description: ["&3Liquifier&r just turns a chemical component to an liquid."]
+			id: "1A9CE6D9C9F5A528"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56D855E743CCB759"
+				table_id: 1098950661447874341L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1757B186668D8008"
+				item: "alchemistry:liquifier"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["12C3EF2A80E1A0EC"]
+			description: ["&aAtomizer&r dissolving chemical components into atoms."]
+			id: "25D7BA1187C36401"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2184840D6DF0D012"
+				table_id: 1098950661447874341L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "0296E213194914F5"
+				item: "alchemistry:atomizer"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["26482F73059D17A3"]
+			description: [
+				"&1Molybdenum&r is a material that is required for the HSS-G alloy that will allow you to craft Alchemistry, Modern Industrialization quantum machinery. "
+				""
+			]
+			id: "392F0770FD7B70E7"
+			tasks: [{
+				id: "2AD20E8857960CBB"
+				item: "chemlib:molybdenum_ingot"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["26482F73059D17A3"]
+			description: [
+				"&8Vanadium&r is a material that is required for the HSS-G alloy that will allow you to craft Alchemistry, Modern Industrialization quantum machinery."
+				""
+			]
+			id: "368755A4DBD7693C"
+			tasks: [{
+				id: "3ECF126BBA28A6E4"
+				item: "chemlib:vanadium_ingot"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"392F0770FD7B70E7"
+				"368755A4DBD7693C"
+			]
+			description: ["&eHSS-G&r is an IV alloy, that can make your quantum machinery run more smoothly and is required for the Alchemistry machinery."]
+			id: "598D2BB093FAA95E"
+			rewards: [{
+				count: 4
+				id: "70865DA98284E097"
+				item: "modern_industrialization:hssg_plate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "31DD1EC8532AEB7A"
+				item: "modern_industrialization:hssg_ingot"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["598D2BB093FAA95E"]
+			description: ["If you put &eHSS-G&r alloy with &dArgon&r from Modern Industrialization into EBF, you'll create &6Chemically Inert HSS-G Casings&r. They can be used on IV tier to craft Alchemistry machinery and in later tiers."]
+			id: "12C3EF2A80E1A0EC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "268D11422726C2A5"
+				table_id: 1098950661447874341L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "323F429D74E438B6"
+				item: "modern_industrialization:chemically_inert_hssg_casing"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["215A2169F09C70F7"]
+			description: ["Welcome to the LuV Tier! While most of the endgame has been changed, the Fusion Line hasn't. Get a Quantum Casing to progress to the Singularity from MI."]
+			id: "5AAA77D3A2DCD656"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C2205465DD7BA01"
+				table_id: 1415984687807285627L
+				type: "random"
+			}]
+			tasks: [{
+				id: "048D330B66CDBBD1"
+				item: "modern_industrialization:quantum_machine_hull"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["215A2169F09C70F7"]
+			description: ["If you put &2HSS-E&r alloy with &2Chlorine Gas&r &o(from Alchemistry, not Modern Industrialization!!)&r into EBF, you'll create &6Chemically Inert HSS-G Casings&r. They can be used on LuV tier to craft Quantum Machine Hulls."]
+			id: "035F1EABD0BDB02A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CD3AC1BCD54AA45"
+				table_id: 4105254141913357569L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4D04E06899A65696"
+				item: "modern_industrialization:chemically_inert_hsse_casing"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["26482F73059D17A3"]
+			description: [
+				"&9Cobalt&r is a material that is required for the HSS-E alloy that will allow you to craft Alchemistry, Modern Industrialization quantum machinery. "
+				""
+			]
+			id: "26D732DA1C5D6C79"
+			tasks: [{
+				id: "66413380390B1088"
+				item: "chemlib:cobalt_ingot"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"4AFF1C1D30A3AB0B"
+				"26D732DA1C5D6C79"
+			]
+			description: ["&2HSS-E&r is an ZPM alloy, that can make your quantum machinery run more smoothly and is required for the Fission Reactors and Quantum Machine Hulls."]
+			id: "215A2169F09C70F7"
+			rewards: [{
+				count: 4
+				id: "2DF0DD675D2F03B5"
+				item: "modern_industrialization:hsse_plate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4B7647D22A55A1EF"
+				item: "modern_industrialization:hsse_ingot"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4AFF1C1D30A3AB0B"]
+			description: ["If you put &dHSS-S&r alloy with &6Neon Gas&r &o(from Alchemistry, not Modern Industrialization!!)&r into EBF, you'll create &6Chemically Inert HSS-G Casings&r. They can be used on LuV tier to craft Quantum Machine Hulls."]
+			id: "16019C5D61B7C277"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12B37F6D7C0944E0"
+				table_id: 4105254141913357569L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7AD513CEC43DD6EC"
+				item: "modern_industrialization:chemically_inert_hsss_casing"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["598D2BB093FAA95E"]
+			description: ["&5HSS-S&r is an LuV alloy, that can make your quantum machinery run more smoothly and is required for the Alchemistry machinery."]
+			id: "4AFF1C1D30A3AB0B"
+			rewards: [{
+				count: 4
+				id: "458950BBAEF9A0EE"
+				item: "modern_industrialization:hsss_plate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6212559B39D67050"
+				item: "modern_industrialization:hsss_ingot"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["06F6513E510F33AD"]
+			description: [
+				"With the power of compressors and Materializer, you can compress different resources into their respectives Singularities. &dSingularity&r is a fifth of state of a material that can get any form, shape, size and even type! This state allows a material to change the way how chemical reaction of the material type works."
+				"{@pagebreak}"
+				"To get the any Singularity, you need to get 100.000 items of a material that you want to turn into it. While there are many possibilities of these Singularities, you can make only some of them, sadly. Other ones require a huge amount of SE (Space Energy) or unknown stages to get them."
+				""
+				"&bNote:&r Matter Condenser does not consume actually the material, but consumes the fuel. You need to collect materials once!"
+			]
+			id: "345ABC8BF4BBB94E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "62C7C7B629A5BFE4"
+				table_id: 1415984687807285627L
+				type: "random"
+			}]
+			subtitle: "What if compressors had a life like a furnace?.."
+			tasks: [{
+				id: "1D02D37CC76AA4EA"
+				item: "artis:condenser"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["56E255BAE83F839C"]
+			description: [
+				"After meeting your new computational powers, you started to find out the possibilities of quantum technologies. However, you noticed that the &bAdvanced Crafting Table&r can't do that much, sadly. You try your best to squeeze the quantum computational power to materialize things using transcendent matter... and built Materializer, which allows to create devices beyond your &dimagination&r... "
+				""
+				"Note, that the table will void any items inside due to it's instability on the Elerion."
+			]
+			id: "06F6513E510F33AD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0033D64E3F2794C3"
+				table_id: 1098950661447874341L
+				type: "loot"
+			}]
+			subtitle: "Tech meets Magic, isn't it good?"
+			tasks: [{
+				id: "6E41E6E61C2D24E5"
+				item: "artis:the_craftinator"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2FDA67B4920D335D"]
+			description: [
+				"With the power of the &dQuantum Circuits&r, you may extend the possibilities of Crafting Table. It is a way complicated way to craft things, however, this table allows you to create machinery, wherever Assembler cannot craft for you, such as &bAlchemistry&r machines, &bAdvanced Reborn&r upgrades, &bAvaritia&r catalysts and more.\\"
+				""
+				"Note, that the table will void any items inside due to it's instability on the Elerion."
+			]
+			id: "56E255BAE83F839C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "08B26FC80850E485"
+				table_id: 1098950661447874341L
+				type: "choice"
+			}]
+			subtitle: "Wait, this is not the end?"
+			tasks: [{
+				id: "003A9EB1264F39A1"
+				item: "artis:advanced_crafting_table"
+				type: "item"
+			}]
+			title: "Your New Crafty Friend"
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["06F6513E510F33AD"]
+			description: [
+				"Perhaps... I meant... Yes, we're meeting &8Neutrons&r for the second time. &bMaterializer&r allows you to replicate pure neutrons without any radiation under its powerful quantum circumstances. While the &8Neutrons&r are pretty stable when it meets this world, it may easily come unstable "
+				"when they meet different materials and even &dSingularities&r. Be careful!"
+				""
+				"&bNeutron Collector&r tries to create a stable variant of a small amount of Neutrons. Let the real fun begin!"
+			]
+			id: "5E8DED9759C62732"
+			rewards: [
+				{
+					id: "3A601D80FAE03F4D"
+					item: "avaritia:neutronium_nugget"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "63A3072C7AE4A98F"
+					table_id: 1415984687807285627L
+					type: "choice"
+				}
+			]
+			subtitle: "No, no, I meant..."
+			tasks: [{
+				id: "3BD7448AE1A8FEA7"
+				item: "avaritia:neutron_collector"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5E8DED9759C62732"]
+			description: [
+				"&8Neutronium Ingot&r is a massive amount of neutron piles compressed into a form of ingot! "
+				""
+				"Basically, this quest is a mark that you farmed enough &8Neutronium Ingots&r to proceed."
+			]
+			id: "2650CFB53058DE83"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7235E7EB82ADF2C9"
+				table_id: 1415984687807285627L
+				type: "choice"
+			}]
+			subtitle: "I have been waiting 12 years in Azkaban for this..."
+			tasks: [{
+				count: 4L
+				id: "698196C0CBDDCCCD"
+				item: "avaritia:neutronium_ingot"
+				type: "item"
+			}]
+			title: "Stable Reality... The True Ending Comes..."
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"2650CFB53058DE83"
+				"4AFF1C1D30A3AB0B"
+			]
+			description: [
+				"&cThe Goddess Table&r is the most powerful type of table you'll be able to create. This table unlike others have more crafting space and can work with both Technician and Magician items, while being stable in the Overworld-like conditions."
+				""
+				"Note, that the table will void any items inside due to it's instability on the Elerion."
+			]
+			id: "4F8681D158A3F42C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7AC19FDB02825EB0"
+				table_id: 1415984687807285627L
+				type: "choice"
+			}]
+			subtitle: "Like an angel with cruel and merciless intent..."
+			tasks: [{
+				id: "0106B83A269DEBA7"
+				item: "artis:the_goddess_table"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"4F8681D158A3F42C"
+				"70A8DE3A4CE89847"
+				"0D5C47665A37D348"
+				"68C4A7F079E0B6E3"
+				"7FD2E77E7A02FA84"
+				"76DFB8AEBC95A8A2"
+				"3C44E25478F040E1"
+				"188670CE2EB0FFC1"
+			]
+			description: ["&dInfinity Catalyst&r... A very powerful and the most intriguing artifact, that allows to create the true infinity."]
+			id: "3BE665F290A1D881"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "46C2947309292BE2"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "73B7F6E05C053196"
+					table_id: 4105254141913357569L
+					type: "random"
+				}
+				{
+					count: 4
+					id: "20F6DE7292D58423"
+					item: "avaritia:neutronium_ingot"
+					type: "item"
+				}
+				{
+					id: "3A98EBC4EF1D4D38"
+					item: {
+						Count: 1b
+						id: "botania:tiny_potato"
+						tag: {
+							RepairCost: 0
+							display: {
+								Name: "{\"text\":\"Infinity Friend\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "66F965CB2E7F70C1"
+				item: "avaritia:infinity_catalyst"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3BE665F290A1D881"]
+			description: ["The &dUltimate Ingot&r is a cool rainbow ingot, right?"]
+			id: "749706855FC1B601"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E017A4347D938F4"
+				table_id: 1415984687807285627L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "261281AADD7C538C"
+				item: "avaritia:infinity_ingot"
+				type: "item"
+			}]
+			x: 13.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4F8681D158A3F42C"]
+			description: ["Cosmic Meatballs. A piece of meat that has been soaking in the &8Neutronium&r for hours... Can be eaten endlessly every 2 hours. Restores 10 hearts. Required for the &dUltimate Catalyst&r."]
+			id: "4563AC935B284360"
+			subtitle: "Meatballs from IKEA? No? It's from space!"
+			tasks: [{
+				id: "0D039787ABC45942"
+				item: "avaritia:cosmic_meatballs"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4F8681D158A3F42C"]
+			description: ["&dUltimate Stew&r is basically a soup with everything thrown in it. And it feels delicious. Allows to be eaten endlessly every 2 hours. Restores 10 hearts and gives you different buffs. Required for the &dUltimate Catalyst&r."]
+			id: "4EE9C7B29097335D"
+			subtitle: "Feeling so rainbow..."
+			tasks: [{
+				id: "54BA63D3A15C1883"
+				item: "avaritia:ultimate_stew"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["345ABC8BF4BBB94E"]
+			description: ["&8Iron Singularity&r is the first of the basic &dSingularities&r you'll need to obtain first Goddess components."]
+			id: "70A8DE3A4CE89847"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F26C613AA3CCB23"
+				table_id: 1098950661447874341L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1EAD1997913EC292"
+				item: "avaritia:iron_singularity"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["345ABC8BF4BBB94E"]
+			description: ["&eGold Singularity&r is the second of the basic &dSingularities&r you'll need to obtain first Goddess components."]
+			id: "0D5C47665A37D348"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A4EBFAD1D1B46E0"
+				table_id: 1098950661447874341L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "4B68B69437402C74"
+				item: "avaritia:gold_singularity"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["345ABC8BF4BBB94E"]
+			description: ["&bDiamond Singularity&r is the third of the basic &dSingularities&r you'll need to obtain first Goddess components."]
+			id: "68C4A7F079E0B6E3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1A56DC889D61D28D"
+				table_id: 4105254141913357569L
+				type: "random"
+			}]
+			tasks: [{
+				id: "41FC7BE69B4A281E"
+				item: "avaritia:diamond_singularity"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["345ABC8BF4BBB94E"]
+			description: ["Quartz Singularity is the fourth of the basic &dSingularities&r you'll need to obtain first Goddess components."]
+			id: "7FD2E77E7A02FA84"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "12D46328E53053ED"
+				table_id: 4105254141913357569L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7FBC0DC83F0DEDDF"
+				item: "avaritia:quartz_singularity"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["345ABC8BF4BBB94E"]
+			description: ["&4Redstone Singularity&r is the fifth of the basic &dSingularities&r you'll need to obtain first Goddess components."]
+			id: "76DFB8AEBC95A8A2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3C4C539103542E5C"
+				table_id: 1098950661447874341L
+				type: "random"
+			}]
+			tasks: [{
+				id: "54520D33AE1C04AC"
+				item: "avaritia:redstone_singularity"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["345ABC8BF4BBB94E"]
+			description: ["&aEmerald Singularity&r is the sixth of the basic &dSingularities&r you'll need to obtain first Goddess components."]
+			id: "3C44E25478F040E1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "36BF883EF5B23A76"
+				table_id: 4105254141913357569L
+				type: "random"
+			}]
+			tasks: [{
+				id: "14C4B143B89DE8CB"
+				item: "avaritia:emerald_singularity"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["345ABC8BF4BBB94E"]
+			description: ["&1Lapis Singularity&r is the seventh of the basic &dSingularities&r you'll need to obtain first Goddess components."]
+			id: "188670CE2EB0FFC1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3E5EA69EF4BA6BA2"
+				table_id: 1098950661447874341L
+				type: "random"
+			}]
+			tasks: [{
+				id: "12039D4A9238A9DC"
+				item: "avaritia:lapis_singularity"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4F8681D158A3F42C"]
+			description: [
+				"&l&6!READ CAREFULLY IF YOU'RE GOING TO COMPLETE THIS QUEST!&r&r"
+				""
+				"&4Everything you did.&r"
+				"&4Everyone you met.&r"
+				"&4Everything is not giving you happiness now.&r"
+				""
+				"&4You wish that you could turn back time&r"
+				"&4Cause now the guilt is all mine&r"
+				"&4Can't live without the trust from those you love&r"
+				""
+				"&cYou've reached a moment of time, where everything is shattered and falls apart.&r &cEverything is gone wrong.&r &cThis is the&r &breal beginning&r &cof your journey in this modpack.&r"
+				""
+				"You need to prepare something, before The Goddess will touch you."
+				""
+				"After getting a touch of a Goddess... You'll be able to change your internal conciousness and polarity. Change everything you lost and everything you did."
+				""
+				"&b--- Developer's Note ---&r"
+				""
+				"&aShattered Orb of the Elerion.&r This powerful artifact from The Goddess can change the owner's reality. It reverts the whole player to state of nothing. After the right-click of the orb, player will be prompted to re-choose the role. You can waste the &aShattered Orb of the Elerion&r and re-select a role that you had, but this will make no sense for you. You need to select another role to progress further. If you got there as a Magician, select The Technician role. If you got there as a Technician, select The Magician role."
+				""
+				"Also note, that ALL OF THE ITEMS SPECIFIED FOR THE PREVIOUS ROLE will be dropped once you relogged to the world/server."
+			]
+			id: "44FBDED4D9E226BE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13682EBC3D6AF1B9"
+				table_id: 5901057256958333207L
+				type: "random"
+			}]
+			subtitle: "Go forth, young boy, and you'll become a legend..."
+			tasks: [{
+				id: "7AF969A30D736F8F"
+				item: "origins:orb_of_origin"
+				type: "item"
+			}]
+			title: "There Is No Turning Back"
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["345ABC8BF4BBB94E"]
+			description: [
+				"To power your Matter Condenser, you can find out the possibilities to fuel it. Condenser uses up to x50 more fuel for any recipe."
+				""
+				"Here are some solutions:"
+				""
+				"Fuel = Time of Burning"
+				"Blaze Cake = <1 Seconds"
+				"Coal Block = 1.6 Seconds"
+				"Antracide Block = 2 Seconds"
+				"Argent Energy = 32.7 Seconds"
+			]
+			id: "7C0D8A87C7DB9AE7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6EFBE9F166A8EE9F"
+				table_id: 20727769443880000L
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 64L
+					id: "10686FC68C8D65C6"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:coal_blocks"
+						}
+					}
+					title: "Any #c:coal_blocks"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "5D544508A22540FE"
+					item: "create:blaze_cake"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "6FD5DD8C8D922810"
+					item: "doom:argent_energy"
+					type: "item"
+				}
+			]
+			title: "Fuel for the Worthy!"
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"345ABC8BF4BBB94E"
+				"3BE665F290A1D881"
+			]
+			description: [
+				"The same as &8Matter Compressor&r, but does not require any fuel and requires only 200 items, instead of 100000."
+				""
+				"Note that you need to craft Infinity Catalyst first and automate the Singularities Line before accessing this way to autocraft &dSingularities&r."
+			]
+			hide_dependency_lines: true
+			id: "5EAA6C59220D9CEB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7C2FBB6C9EFF1268"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "54EB51A4EDAE1C0B"
+					table_id: 1415984687807285627L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "68A449065FF5CE2A"
+					table_id: 1415984687807285627L
+					type: "choice"
+				}
+			]
+			tasks: [{
+				id: "795DDFA682B37095"
+				item: "avaritia:neutronium_compressor"
+				type: "item"
+			}]
+			title: "All The Things Are Compressed"
+			x: 8.0d
+			y: 0.5d
+		}
+	]
+	subtitle: ["PhD in Theoretical Physics!"]
+	title: "&6Глава VI: Квантовые вычисления"
+}

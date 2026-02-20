@@ -1,0 +1,390 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "0"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "0"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "1"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "1"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "1"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "2"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "2"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "2"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "3"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "3"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "3"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "4"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "4"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "4"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "5"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "5"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "5"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "6"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "6"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "6"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "7"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "7"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "7"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "8"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "8"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "8"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "9"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "9"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "9"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "10"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "10"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "10"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "11"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "11"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "11"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "12"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "12"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "12"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "13"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "13"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "13"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "14"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "14"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "14"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "none",
+			"age": "15"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "default",
+			"age": "15"
+		},
+		"Name": "spectrum:failing"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"conversion": "special",
+			"age": "15"
+		},
+		"Name": "spectrum:failing"
+	}
+]

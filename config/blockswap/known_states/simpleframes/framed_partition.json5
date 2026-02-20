@@ -1,0 +1,1622 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"on_x": "true"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"on_x": "false"
+		},
+		"Name": "simpleframes:framed_partition"
+	}
+]

@@ -1,0 +1,102 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_wall": "true",
+			"facing": "north"
+		},
+		"Name": "miskatonicmysteries:yellow_sign"
+	},
+	{
+		"Name": "miskatonicmysteries:yellow_sign"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_wall": "true",
+			"facing": "east"
+		},
+		"Name": "miskatonicmysteries:yellow_sign"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_wall": "false",
+			"facing": "east"
+		},
+		"Name": "miskatonicmysteries:yellow_sign"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_wall": "true",
+			"facing": "south"
+		},
+		"Name": "miskatonicmysteries:yellow_sign"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_wall": "false",
+			"facing": "south"
+		},
+		"Name": "miskatonicmysteries:yellow_sign"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_wall": "true",
+			"facing": "west"
+		},
+		"Name": "miskatonicmysteries:yellow_sign"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_wall": "false",
+			"facing": "west"
+		},
+		"Name": "miskatonicmysteries:yellow_sign"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_wall": "true",
+			"facing": "up"
+		},
+		"Name": "miskatonicmysteries:yellow_sign"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_wall": "false",
+			"facing": "up"
+		},
+		"Name": "miskatonicmysteries:yellow_sign"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_wall": "true",
+			"facing": "down"
+		},
+		"Name": "miskatonicmysteries:yellow_sign"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"in_wall": "false",
+			"facing": "down"
+		},
+		"Name": "miskatonicmysteries:yellow_sign"
+	}
+]

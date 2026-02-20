@@ -1,0 +1,4854 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"direction": "down"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"direction": "up"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"direction": "north"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"direction": "south"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"direction": "west"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"direction": "east"
+		},
+		"Name": "simpleframes:framed_cover_corner"
+	}
+]

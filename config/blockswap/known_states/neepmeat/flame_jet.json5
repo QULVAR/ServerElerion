@@ -1,0 +1,102 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"running": "true",
+			"facing": "north"
+		},
+		"Name": "neepmeat:flame_jet"
+	},
+	{
+		"Name": "neepmeat:flame_jet"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"running": "true",
+			"facing": "east"
+		},
+		"Name": "neepmeat:flame_jet"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"running": "false",
+			"facing": "east"
+		},
+		"Name": "neepmeat:flame_jet"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"running": "true",
+			"facing": "south"
+		},
+		"Name": "neepmeat:flame_jet"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"running": "false",
+			"facing": "south"
+		},
+		"Name": "neepmeat:flame_jet"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"running": "true",
+			"facing": "west"
+		},
+		"Name": "neepmeat:flame_jet"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"running": "false",
+			"facing": "west"
+		},
+		"Name": "neepmeat:flame_jet"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"running": "true",
+			"facing": "up"
+		},
+		"Name": "neepmeat:flame_jet"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"running": "false",
+			"facing": "up"
+		},
+		"Name": "neepmeat:flame_jet"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"running": "true",
+			"facing": "down"
+		},
+		"Name": "neepmeat:flame_jet"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"running": "false",
+			"facing": "down"
+		},
+		"Name": "neepmeat:flame_jet"
+	}
+]

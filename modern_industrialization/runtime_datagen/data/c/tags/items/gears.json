@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "#c:aluminum_gears",
+    "#c:bronze_gears",
+    "#c:calorite_gears",
+    "#c:copper_gears",
+    "#c:desh_gears",
+    "#c:enderium_gears",
+    "#c:gold_gears",
+    "#c:hsse_gears",
+    "#c:hssg_gears",
+    "#c:hsss_gears",
+    "#c:invar_gears",
+    "#c:iron_gears",
+    "#c:ostrum_gears",
+    "#c:polytetrafluoroethylene_gears",
+    "#c:stainless_steel_gears",
+    "#c:steel_gears",
+    "#c:tin_gears",
+    "#c:titanium_gears",
+    "#c:tungstensteel_gears",
+    "#c:zinc_gears"
+  ]
+}

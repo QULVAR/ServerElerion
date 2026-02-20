@@ -1,0 +1,113 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"section": "bottom",
+			"nogrow": "true"
+		},
+		"Name": "paradise_lost:weeping_cloudburst"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"section": "bottom",
+			"nogrow": "true"
+		},
+		"Name": "paradise_lost:weeping_cloudburst"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"section": "body",
+			"nogrow": "true"
+		},
+		"Name": "paradise_lost:weeping_cloudburst"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"section": "body",
+			"nogrow": "true"
+		},
+		"Name": "paradise_lost:weeping_cloudburst"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"section": "top",
+			"nogrow": "true"
+		},
+		"Name": "paradise_lost:weeping_cloudburst"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"section": "top",
+			"nogrow": "true"
+		},
+		"Name": "paradise_lost:weeping_cloudburst"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"section": "bottom",
+			"nogrow": "false"
+		},
+		"Name": "paradise_lost:weeping_cloudburst"
+	},
+	{
+		"Name": "paradise_lost:weeping_cloudburst"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"section": "body",
+			"nogrow": "false"
+		},
+		"Name": "paradise_lost:weeping_cloudburst"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"section": "body",
+			"nogrow": "false"
+		},
+		"Name": "paradise_lost:weeping_cloudburst"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"section": "top",
+			"nogrow": "false"
+		},
+		"Name": "paradise_lost:weeping_cloudburst"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"section": "top",
+			"nogrow": "false"
+		},
+		"Name": "paradise_lost:weeping_cloudburst"
+	}
+]

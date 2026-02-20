@@ -1,0 +1,7277 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "0",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "simpleframes:framed_door"
+	}
+]

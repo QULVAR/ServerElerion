@@ -1,0 +1,644 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "north",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "north",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "king_crest",
+			"facing": "north",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "king_crest",
+			"facing": "north",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "torn_king_crest",
+			"facing": "north",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "torn_king_crest",
+			"facing": "north",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "insufferable_crypt",
+			"facing": "north",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "insufferable_crypt",
+			"facing": "north",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "south",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "south",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "king_crest",
+			"facing": "south",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "king_crest",
+			"facing": "south",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "torn_king_crest",
+			"facing": "south",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "torn_king_crest",
+			"facing": "south",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "insufferable_crypt",
+			"facing": "south",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "insufferable_crypt",
+			"facing": "south",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "west",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "west",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "king_crest",
+			"facing": "west",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "king_crest",
+			"facing": "west",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "torn_king_crest",
+			"facing": "west",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "torn_king_crest",
+			"facing": "west",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "insufferable_crypt",
+			"facing": "west",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "insufferable_crypt",
+			"facing": "west",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "east",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "east",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "king_crest",
+			"facing": "east",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "king_crest",
+			"facing": "east",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "torn_king_crest",
+			"facing": "east",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "torn_king_crest",
+			"facing": "east",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "insufferable_crypt",
+			"facing": "east",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "insufferable_crypt",
+			"facing": "east",
+			"centered": "true"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "north",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "north",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "king_crest",
+			"facing": "north",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "torn_king_crest",
+			"facing": "north",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "torn_king_crest",
+			"facing": "north",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "insufferable_crypt",
+			"facing": "north",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "insufferable_crypt",
+			"facing": "north",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "south",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "south",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "king_crest",
+			"facing": "south",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "king_crest",
+			"facing": "south",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "torn_king_crest",
+			"facing": "south",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "torn_king_crest",
+			"facing": "south",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "insufferable_crypt",
+			"facing": "south",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "insufferable_crypt",
+			"facing": "south",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "west",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "west",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "king_crest",
+			"facing": "west",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "king_crest",
+			"facing": "west",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "torn_king_crest",
+			"facing": "west",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "torn_king_crest",
+			"facing": "west",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "insufferable_crypt",
+			"facing": "west",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "insufferable_crypt",
+			"facing": "west",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "east",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "promenade_of_the_condemned",
+			"facing": "east",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "king_crest",
+			"facing": "east",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "king_crest",
+			"facing": "east",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "torn_king_crest",
+			"facing": "east",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "torn_king_crest",
+			"facing": "east",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "true",
+			"pattern": "insufferable_crypt",
+			"facing": "east",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waving": "false",
+			"pattern": "insufferable_crypt",
+			"facing": "east",
+			"centered": "false"
+		},
+		"Name": "minecells:biome_banner"
+	}
+]

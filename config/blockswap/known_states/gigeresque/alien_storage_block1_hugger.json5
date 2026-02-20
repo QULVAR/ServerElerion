@@ -1,0 +1,166 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "open",
+			"facing": "north"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "opened",
+			"facing": "north"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "close",
+			"facing": "north"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "closing",
+			"facing": "north"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "open",
+			"facing": "south"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "opened",
+			"facing": "south"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "close",
+			"facing": "south"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "closed",
+			"facing": "south"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "closing",
+			"facing": "south"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "open",
+			"facing": "west"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "opened",
+			"facing": "west"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "close",
+			"facing": "west"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "closed",
+			"facing": "west"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "closing",
+			"facing": "west"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "open",
+			"facing": "east"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "opened",
+			"facing": "east"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "close",
+			"facing": "east"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "closed",
+			"facing": "east"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"storage_state": "closing",
+			"facing": "east"
+		},
+		"Name": "gigeresque:alien_storage_block1_hugger"
+	}
+]

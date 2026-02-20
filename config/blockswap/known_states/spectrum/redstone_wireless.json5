@@ -1,0 +1,2564 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "white"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "orange"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "magenta"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "light_blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "yellow"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "lime"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "pink"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "light_gray"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "cyan"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "purple"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "blue"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "brown"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "green"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "red"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "north",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "north",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "north",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "north",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "south",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "south",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "south",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "south",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "west",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "west",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "west",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "west",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "true",
+			"facing": "east",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "true",
+			"facing": "east",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "true",
+			"powered": "false",
+			"facing": "east",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"sender": "false",
+			"powered": "false",
+			"facing": "east",
+			"channel": "black"
+		},
+		"Name": "spectrum:redstone_wireless"
+	}
+]

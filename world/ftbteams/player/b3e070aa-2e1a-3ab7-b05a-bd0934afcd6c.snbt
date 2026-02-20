@@ -1,0 +1,17 @@
+{
+	id: "b3e070aa-2e1a-3ab7-b05a-bd0934afcd6c"
+	type: "player"
+	player_name: "l1INCHIK_Z5"
+	ranks: {
+		b3e070aa-2e1a-3ab7-b05a-bd0934afcd6c: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "l1INCHIK_Z5"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59CFFF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

@@ -1,0 +1,17 @@
+{
+	id: "548524a3-db81-3a8f-a573-42bedc3d5fd4"
+	type: "player"
+	player_name: "Timka"
+	ranks: {
+		548524a3-db81-3a8f-a573-42bedc3d5fd4: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Timka"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF8159"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

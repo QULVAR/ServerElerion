@@ -1,0 +1,329 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "top",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "bottom",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"open": "true",
+			"facing": "north"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "top",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "bottom",
+			"open": "false",
+			"facing": "north"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "top",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "bottom",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"open": "true",
+			"facing": "east"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "top",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "bottom",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"open": "false",
+			"facing": "east"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "top",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "bottom",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"open": "true",
+			"facing": "south"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "top",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "bottom",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"open": "false",
+			"facing": "south"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "top",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "bottom",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"open": "true",
+			"facing": "west"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "top",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "bottom",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"open": "false",
+			"facing": "west"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "top",
+			"open": "true",
+			"facing": "up"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "bottom",
+			"open": "true",
+			"facing": "up"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"open": "true",
+			"facing": "up"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "top",
+			"open": "false",
+			"facing": "up"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "bottom",
+			"open": "false",
+			"facing": "up"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"open": "false",
+			"facing": "up"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "top",
+			"open": "true",
+			"facing": "down"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "bottom",
+			"open": "true",
+			"facing": "down"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"open": "true",
+			"facing": "down"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "top",
+			"open": "false",
+			"facing": "down"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "bottom",
+			"open": "false",
+			"facing": "down"
+		},
+		"Name": "neepmeat:metal_barrel"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"open": "false",
+			"facing": "down"
+		},
+		"Name": "neepmeat:metal_barrel"
+	}
+]

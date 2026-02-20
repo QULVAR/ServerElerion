@@ -1,0 +1,17 @@
+{
+	id: "c158afc4-717c-4b38-bd10-f004d64b51c9"
+	type: "player"
+	player_name: "vilyy_"
+	ranks: {
+		47b98a35-96eb-3c3d-81a8-9e98fa611aea: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "vilyy_"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF6359"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

@@ -1,0 +1,714 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "1"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "2"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "3"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "4"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "5"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "6"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "7"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "8"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "9"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "10"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "11"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "12"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "13"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "14"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "15"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "16"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "17"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "18"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "19"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "20"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "21"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "22"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "23"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "24"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "25"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "26"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "27"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "28"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "29"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "30"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "31"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "32"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "33"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "34"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "35"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "36"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "37"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "38"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "39"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "40"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "41"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "42"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "43"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "44"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "45"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "46"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "47"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "48"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "49"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "50"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "51"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "52"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "53"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "54"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "55"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "56"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "57"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "58"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "59"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "60"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "61"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "62"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "63"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "64"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "65"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "66"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "67"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "68"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "69"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "70"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "71"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "72"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "73"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "74"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "75"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "76"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "77"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "78"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "79"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "80"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "81"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "82"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "83"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "84"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "85"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "86"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "87"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "88"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "89"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "90"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "91"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "92"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "93"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "94"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "95"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "96"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "97"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "98"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "99"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"texture_id": "100"
+		},
+		"Name": "simpleframes:framed_carpet_block"
+	}
+]

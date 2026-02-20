@@ -1,0 +1,7 @@
+// 1.19.2	2026-02-16T18:31:51.636706	Tags for minecraft:block
+b0c977147f207d0c114425f1a75f6448bd92d4f9 data/c/tags/blocks/ores.json
+ca58ee52a71ae69946b4752ed12838db4298d6ad data/c/tags/blocks/movement_restricted.json
+f469cea25ffc57683eab6ea264c9c92c7d5572b9 data/c/tags/blocks/quartz_ores.json
+a539de012ace42efa62ffc653f9aa4fc53897335 data/carrier/tags/blocks/blacklist.json
+1b7a4d0d2dcc35860218accf5b02fe56dab223fa data/minecraft/tags/blocks/needs_stone_tool.json
+00ebf1985318a379dc606b6ab667c471440b11fb data/minecraft/tags/blocks/mineable/pickaxe.json

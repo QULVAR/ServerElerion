@@ -1,0 +1,437 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "true",
+			"edge": "down_north"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "true",
+			"edge": "down_north"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "false",
+			"edge": "down_north"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "true",
+			"edge": "down_south"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "true",
+			"edge": "down_south"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "false",
+			"edge": "down_south"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "false",
+			"edge": "down_south"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "true",
+			"edge": "up_south"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "true",
+			"edge": "up_south"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "false",
+			"edge": "up_south"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "false",
+			"edge": "up_south"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "true",
+			"edge": "up_north"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "true",
+			"edge": "up_north"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "false",
+			"edge": "up_north"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "false",
+			"edge": "up_north"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "true",
+			"edge": "north_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "true",
+			"edge": "north_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "false",
+			"edge": "north_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "false",
+			"edge": "north_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "true",
+			"edge": "south_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "true",
+			"edge": "south_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "false",
+			"edge": "south_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "false",
+			"edge": "south_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "true",
+			"edge": "south_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "true",
+			"edge": "south_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "false",
+			"edge": "south_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "false",
+			"edge": "south_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "true",
+			"edge": "north_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "true",
+			"edge": "north_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "false",
+			"edge": "north_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "false",
+			"edge": "north_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "true",
+			"edge": "down_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "true",
+			"edge": "down_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "false",
+			"edge": "down_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "false",
+			"edge": "down_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "true",
+			"edge": "up_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "true",
+			"edge": "up_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "false",
+			"edge": "up_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "false",
+			"edge": "up_west"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "true",
+			"edge": "up_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "true",
+			"edge": "up_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "false",
+			"edge": "up_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "false",
+			"edge": "up_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "true",
+			"edge": "down_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "true",
+			"edge": "down_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "true",
+			"templates_light": "false",
+			"edge": "down_east"
+		},
+		"Name": "templates:tiny_slope"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"waterlogged": "false",
+			"templates_light": "false",
+			"edge": "down_east"
+		},
+		"Name": "templates:tiny_slope"
+	}
+]

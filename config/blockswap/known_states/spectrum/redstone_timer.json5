@@ -1,0 +1,2004 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "north",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "north",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "north",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "north",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "north",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "north",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "north",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "north",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "north",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "north",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "south",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "south",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "south",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "south",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "south",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "south",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "south",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "south",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "south",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "south",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "west",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "west",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "west",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "west",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "west",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "west",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "west",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "west",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "west",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "west",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "east",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "east",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "east",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "east",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "east",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "east",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "east",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "east",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "east",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "east",
+			"active_time": "four_ticks"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "north",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "north",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "north",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "north",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "north",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "north",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "north",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "north",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "north",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "south",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "south",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "south",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "south",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "south",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "south",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "south",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "south",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "south",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "south",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "west",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "west",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "west",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "west",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "west",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "west",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "west",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "west",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "west",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "west",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "east",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "east",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "east",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "east",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "east",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "east",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "east",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "east",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "east",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "east",
+			"active_time": "one_second"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "north",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "north",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "north",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "north",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "north",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "north",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "north",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "north",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "north",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "north",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "south",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "south",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "south",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "south",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "south",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "south",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "south",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "south",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "south",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "south",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "west",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "west",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "west",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "west",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "west",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "west",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "west",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "west",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "west",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "west",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "east",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "east",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "east",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "east",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "east",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "east",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "east",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "east",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "east",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "east",
+			"active_time": "ten_seconds"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "north",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "north",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "north",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "north",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "north",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "north",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "north",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "north",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "north",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "north",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "south",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "south",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "south",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "south",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "south",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "south",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "south",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "south",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "south",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "south",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "west",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "west",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "west",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "west",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "west",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "west",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "west",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "west",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "west",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "west",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "east",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "east",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "east",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "east",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "east",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "east",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "east",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "east",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "east",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "east",
+			"active_time": "one_minute"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "north",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "north",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "north",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "north",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "north",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "north",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "north",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "north",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "north",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "north",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "south",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "south",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "south",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "south",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "south",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "south",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "south",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "south",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "south",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "south",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "west",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "west",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "west",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "west",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "west",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "west",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "west",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "west",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "west",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "west",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "four_ticks",
+			"facing": "east",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "four_ticks",
+			"facing": "east",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_second",
+			"facing": "east",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_second",
+			"facing": "east",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_seconds",
+			"facing": "east",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_seconds",
+			"facing": "east",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "one_minute",
+			"facing": "east",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "one_minute",
+			"facing": "east",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "true",
+			"inactive_time": "ten_minutes",
+			"facing": "east",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"powered": "false",
+			"inactive_time": "ten_minutes",
+			"facing": "east",
+			"active_time": "ten_minutes"
+		},
+		"Name": "spectrum:redstone_timer"
+	}
+]

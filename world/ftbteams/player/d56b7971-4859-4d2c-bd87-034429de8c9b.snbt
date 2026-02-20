@@ -1,0 +1,17 @@
+{
+	id: "d56b7971-4859-4d2c-bd87-034429de8c9b"
+	type: "player"
+	player_name: "QULVAR"
+	ranks: {
+		d56b7971-4859-4d2c-bd87-034429de8c9b: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "QULVAR"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FF85"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

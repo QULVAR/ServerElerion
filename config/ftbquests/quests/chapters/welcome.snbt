@@ -1,0 +1,442 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome"
+	group: ""
+	icon: "minecraft:diamond"
+	id: "3EFF979EDF05961B"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Добро пожаловать в сборку &aElerion: Blood 'N' Steel&f!"
+				""
+				"Эта &aкнига&f будет вашим путеводителем по всему модпаку. &6Прогресс&r разбит на &2главы&f, вы должны выполнить все &dобязательные квесты&r в одной главе, чтобы перейти к следующей."
+				""
+				"Не беспокойтесь о потере &bкниги заданий&f. Вы можете получить доступ к квестам, нажав &bКнигу квестов&f в левом верхнем углу вашего инвентаря!"
+				""
+				"Выполнение квестов вознаградит вас &bXP и предметами&f, так что стоит следить за вашим путешествием."
+				""
+				"Основное внимание в этой сборке уделяется моду &aModern Industrialization&f, моду, похожему на &2GregTech&f, который позволит вам создавать сложные линии обработки предметов и множество средств автоматизации. А также и магическим модам, как &aBotania&r, &9Spectrum&r, &dSpellblades&r, &5Hexcasting&r"
+				""
+				"Не бойтесь упоминания &2GregTech&f, так как в &aMI&f есть много изменений, которые сделают игру намного проще, например:"
+				""
+				"- Удаление &6отдельных многоуровневых машин&r, вы можете &aразгонять&f скорости машин по мере продвижения."
+				""
+				"- Удаление &rполудюжины утомительных инструментов&r на &r ранних этапах создания игры&r."
+				""
+				"- Мощная &bpipe-система&r, к которой вы получаете доступ очень рано. Она же система кондуитов из &3Ender IO&r."
+				""
+				"- Способы &3генерации ресурсов&r, не покидая своей базы!"
+			]
+			icon: "byg:rainbow_eucalyptus_sapling"
+			id: "2174585D87F83C89"
+			rewards: [{
+				id: "695C833217AB4D8C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				id: "3ABF0361BC517181"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "&aWelcome!"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: [
+				"&eREI&f или &eRoughlyEnoughItems&f — это мод поиска предметов, включенный в сборку. Знание того, как использовать &eREI&f, будет ключевым моментом в завершении сборки. Те, кто имеет опыт работы с &dJEI&r или &dJustEnoughItems&r, найдут эти два мода &2очень знакомыми&r."
+				""
+				"Вы можете использовать панель внизу вашего инвентаря для &aпоиска&r &eREI&f. Кроме того, если навести указатель мыши на предмет в инвентаре и нажать «&6R&r», отобразится сообщение «2как создать&f» указанный предмет. Альтернативно вы можете нажать «&6U&r», чтобы &3увидеть все возможности использования&f предмета в вашем инвентаре."
+				"При наведении курсора на элементы на страницах &eREI&f справа вы можете щелкнуть левой кнопкой мыши, чтобы просмотреть рецепты, и щелкнуть правой кнопкой мыши, чтобы просмотреть их использование."
+				""
+				"Знание того, как выполнять более сложные поиски, также будет полезно."
+				"&b@modname&f — будет выполнять поиск в REI всех предметов, предоставленных определенным модом."
+				"&e$tagname&f — это будет искать REI для всех элементов в указанном теге, что полезно для поиска таких вещей, как $ingots."
+			]
+			icon: "minecraft:writable_book"
+			id: "0563A16875FB0D51"
+			rewards: [{
+				id: "01D51893E26BCCAD"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0BD438227CEDDA08"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "Подсказки по REI"
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: [
+				"Early game may seem easy enough to &cbrute force&r, but once you start getting to the &eelectric and midgame chapters&r of this modpack you're going to run into a lot of &cproblems if you didn't automate anything&r. "
+				""
+				"In general, if you find a way to &aautomate producing something&f, you should do it."
+			]
+			icon: "modern_industrialization:gold_gear"
+			id: "44CD2B9B89F9183C"
+			rewards: [{
+				id: "76FE68EC0D66AB23"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "205CF878A2DFA3D1"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "Automate Everything"
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: [
+				"In the &eChapters&r, quests are separated between &bRequired&f and &eOptional&f. &eOptional&f quests have a &acircular border&f, while &bRequired&f quests have a &asquare border&f."
+				""
+				"To progress, you &cmust&r complete the &bRequired Quests&r, however don't &coverlook&r the &eOptional Quests&r, as they may have important items that will &2help you in your journey&r!"
+			]
+			icon: "minecraft:redstone_torch"
+			id: "2A1B2E53413418E1"
+			rewards: [{
+				id: "45126F96E3D071C5"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "37CF0AB273567327"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "Required Quests"
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: ["This modpack includes &aSimply Swords&f and &eBetter Combat&f. Together these &6overhaul the combat of vanilla Minecraft completely&r and offer a broad variety of &3weapons&r to try out."]
+			icon: {
+				Count: 1b
+				id: "minecells:blood_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1709043780838C78"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5154D4BBD441EF8E"
+					table_id: 1292583397374875582L
+					type: "choice"
+				}
+				{
+					id: "0B207279AC73FEF9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			subtitle: "It's dangerous to go alone!"
+			tasks: [{
+				id: "094A44397AB8351C"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "Better Combat"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: ["This pack includes &aOh The Biomes You'll Go&r as it's primary &eworld generation mod&r. This mod adds &6new biomes (duh), tools, ores, food, and blocks&r to enhance your world. "]
+			icon: "byg:byg_logo"
+			id: "571425ED36DA521C"
+			rewards: [{
+				id: "450AC7A949C1BE02"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6A3D3DA3D5DA4D06"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "Oh the Biomes You'll Go"
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: [
+				"&aMain Progression&f is provided in the &6Chapters&f section. The entries below the &6Side Chapters&r and &aMods&f sections are helpful mods added in the pack that aren't required to &ebeat the pack&r. "
+				""
+				"&eThey may not be required, but they can be &2VERY&e helpful&r!"
+			]
+			icon: "ftbquests:book"
+			id: "0480052F3F1EDAFC"
+			rewards: [{
+				id: "32F27179EF571FEE"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "030C38099F469C1F"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "Chapter Progression"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: ["&6Пытаетесь найти что-то?&r Нажмите два раза &bЛКМ&r по строке поиска и введите название предмета и он будет подсвечиваться среди вашего инвентаря и других слотов."]
+			icon: "minecraft:spyglass"
+			id: "285D484647B28F7C"
+			rewards: [{
+				id: "79E8F21EB634874C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "569515177B4B1050"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "Найти ненайденное."
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: [
+				"В эту сборку входит &eJourneyMap&r. Этот мод позволяет добавлять в закладки локации и просматривать мир вокруг вас!"
+				""
+				"Нажмите «&en&r», чтобы создать новую путевую точку."
+				"Нажмите «&ej&r», чтобы отобразить все ваши путевые точки."
+				"Нажмите «&em&r», чтобы открыть полноэкранную карту."
+			]
+			icon: "minecraft:filled_map"
+			id: "30B0EA852EC4F5A3"
+			rewards: [{
+				id: "1D1F88A59AB19D42"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "005451BD8D8A7C98"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "JourneyMap"
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: [
+				"В этой сборке есть мод &eInventory Profiles Next&r, &3немного похожий&r на &6Forge аналог&r &bInventory Tweaks&r. Он &cво многом отличается&r, и &dдобавляет больше функций&r, таких как &2блокировка слотов&r, &1последовательное создание&r и т. д."
+				""
+				"К этому потребуется некоторое привыкание, вы можете настроить мод, используя кнопки &3 вкладку Mods&r. &6Пожалуйста, дайте автору знать, если по умолчанию включено что-то подозрительное&r."
+			]
+			icon: "minecraft:chest"
+			id: "6496D9E1ADE4B4DD"
+			rewards: [{
+				id: "3DA970B2C89C7494"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Для всех сундуков-монстров здесь лежащих.."
+			tasks: [{
+				id: "6AB3267CA3F32DA3"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "Inventory Profiles Next"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: [
+				"Throughout your progression in this &3questbook&r you will earn &eStaTech Coins&r. These can be used to &acraft certain materials&r you may be needing in your adventure. "
+				""
+				"The coins are &2only rewarded for mainline quest progression&r for balance, and you will &dgradually earn more valuable coins&r as you progress!"
+				""
+				"Check &dREI&r for a list of what you can make with the &eCoins&r!"
+			]
+			icon: "kubejs:coin_rare"
+			id: "1C030F5D0DA882DC"
+			rewards: [
+				{
+					id: "465192FEB4B1BC33"
+					item: "kubejs:coin_common"
+					type: "item"
+				}
+				{
+					id: "2B6191C22764BB0D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			subtitle: "I've seen this before!"
+			tasks: [{
+				id: "34090824E7A87B60"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "StaTech Coins"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: [
+				"Возврат к классической функции &eOptifine&r без необходимости установки этого мода! (Поверьте мне, это &cвсе ломает&r!)"
+				""
+				"Нажмите «&dC&r», чтобы приблизить то, на что вы смотрите. Вы можете объединить этот эффект с &aподзорной трубой&r для &2максимального масштабирования&r."
+			]
+			icon: "swampier_swamps:big_lily_pad"
+			id: "3D5C1FD71120C918"
+			rewards: [{
+				id: "5FEEAC4234C0F3C3"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "I can see clearly now"
+			tasks: [{
+				id: "70399A65136F784E"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "LogicalZoom"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: [
+				"Want to talk to your friends &einside the game itself&r? Included in the pack is the mod &aSimple Voice Chat&r. This does &crequire some setup from the server host &rto get working, but it is &3relatively simple&r to do so and is pretty much &2plug and play&r for any users connecting to your server. "
+				""
+				"If your friend is too loud, your microphone isn't being detected, or any other issue arises, press '&ep&r' to &dopen the config&r for the mod. By default the &9Push to Talk&r key is bound to '&3CAPS LOCK&r'. "
+			]
+			icon: "minecraft:sculk_sensor"
+			id: "1F6617D47FD87D58"
+			rewards: [{
+				id: "736BEFEDA748EEF5"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "6FC30288BFE41B73"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "Simple Voice Chat"
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: ["&aOre generation&r is altered in this pack as of &e1.1.0&r. It now mimics closer to oregen you would find in &aGregTech&r. There's a quest in the &6first chapter&r that goes into more detail on finding ore veins with the &2Prospector's Pick&r, but I figured it would be a good idea to point it out here before anyone got &bconfused as to why they couldn't find ores while caving&r."]
+			icon: "minecraft:iron_ore"
+			id: "390A2E3905298F9A"
+			rewards: [{
+				id: "50078ECC44655780"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "46DE763A26A3430F"
+				title: "Click to Acknowledge"
+				type: "checkmark"
+			}]
+			title: "Altered Oregen"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2174585D87F83C89"]
+			description: [
+				"В этой сборке изменён голод. "
+				""
+				"Механика голода перекочевала из игры Valheim. Она теперь опциональна. "
+				""
+				"Хотите заморочиться и получать баффы от еды и прокачивать себя в битвах? &6Пожалуйста, получите и распишитесь&r. Не хотите? Ну и ладно, жуйте свой хлеб или стейки 100 раз подряд. "
+				""
+				"&cСборка никак не пугает игрока&r, но вы сможете съесть только три (3) типа еды, чтобы повысить своё здоровье и свои характеристики. Также при поедании еды - появляется спринт. "
+				""
+				"Если вы вообще не будете кушать - вы не помрёте, но и с тремя сердечками бегать такое себе удовольствие, наверное... Но вы можете по мере игры повышать свои статы и без еды."
+			]
+			icon: "farmersdelight:hamburger"
+			id: "0C7BF4E37391D555"
+			rewards: [{
+				id: "70200989964DBFDB"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			subtitle: "Добро пожаловать в Valheim."
+			tasks: [{
+				id: "7B7393A38E8997C7"
+				type: "checkmark"
+			}]
+			title: "Кстати, о еде..."
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			description: [
+				"Спасибо, что открыли этот квест."
+				""
+				"Эта сборка разрабатывалась и до сих пор обновляется разработчиком под ником &aDenisMasterHerobrine&r."
+				""
+				"Сборка изначально собрана с нуля, все моды были подобраны с учётом задумки сервера."
+				""
+				"Некоторые скрипты и ассеты (квесты) были взяты из сборки &eStaTech: Industry&r под лицензией &bGNU GPLv3&r. Спасибо огромное автору сборки &estatic&r за их создание."
+				""
+				"Также были взяты некоторые квесты из сборки &2All of Fabric&r. Спасибо огромное &6AK9&r и его команде за квесты."
+				""
+				"Многие крафты были адаптированы под сборку, но возможны некоторые несостыковки, в связи с комплексностью сборки."
+				""
+				"Остальные скрипты, относящиеся к сборке &6Elerion: Blood 'N' Steel&r являются авторскими и залицензированы под лицензией &bARR (All Rights Reserved)&r на момент тестирования и &bGNU GPLv3&r на момент появления сборки в сети."
+				""
+				"Отдельное спасибо таким прекрасным людям как &eVeiTr&r, &7Vorono4ka&r, которые помогали мне с фиксом крашей, патчами модов и с самописными модами для сборки. Спасибо вам за помощь в фиксом багов в столь короткий промежуток времени."
+				""
+				"Приятной игры! >3 "
+			]
+			icon: "ftbquests:book"
+			id: "1AEAFFF9E48D9BA8"
+			rewards: [{
+				id: "476BC13EDE15BA50"
+				item: "heartytrinkets:red_heart"
+				type: "item"
+			}]
+			subtitle: "Про сборку, использованных ассетах и т.п."
+			tasks: [{
+				id: "77E635536296107C"
+				item: "ftbquests:book"
+				type: "item"
+			}]
+			title: "Авторские права и особые благодарности"
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+	title: "&a&lWelcome"
+}
