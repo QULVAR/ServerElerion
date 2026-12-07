@@ -1,173 +1,173 @@
-[18:31:56] [INIT] KubeJS 1902.6.2-build.63; MC 1902 fabric
-[18:31:56] [INIT] Loaded plugins:
-[18:31:56] [INIT] - dev.latvian.mods.kubejs.fabric.BuiltinKubeJSFabricPlugin
-[18:31:56] [INIT] - dev.ftb.mods.ftbxmodcompat.ftbquests.kubejs.KubeJSIntegration
-[18:31:56] [INIT] - dev.ftb.mods.ftbxmodcompat.ftbteams.kubejs.FTBTeamsKubeJSPlugin
-[18:31:56] [INIT] - net.impleri.itemskills.integrations.kubejs.ItemSkillsPlugin
-[18:31:56] [INIT] - dev.thestaticvoid.mi_sound_addon.compat.kubejs.MISoundAddonKubeJSPlugin
-[18:31:56] [INIT] - dev.latvian.mods.kubejs.create.KubeJSCreatePlugin
-[18:31:56] [INIT] - pie.ilikepiefoo.AdditionsPlugin
-[18:31:56] [INIT] - pie.ilikepiefoo.fabric.FabricPlugin
-[18:31:56] [INIT] - net.impleri.playerskills.integration.kubejs.PlayerSkillsPlugin
-[18:31:56] [INIT] - net.impleri.blockskills.integrations.kubejs.BlockSkillsPlugin
-[18:31:56] [INIT] - com.prunoideae.KubeJSBotaniaPlugin
-[18:31:56] [INIT] - net.impleri.fluidskills.integrations.kubejs.FluidSkillsPlugin
-[18:31:56] [INIT] - com.almostreliable.lootjs.kube.LootJSPlugin
-[18:31:56] [INIT] - com.almostreliable.ponderjs.PonderJSPlugin
-[18:31:56] [INIT] - aztech.modern_industrialization.compat.kubejs.MIKubeJSPlugin
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/fixes/quantum_fixes.js in 0.021 s
-[18:31:57] [INFO] elerion_steel_and_bones/restrictions/RoleSelector.js#1: 
+[02:50:10] [INIT] KubeJS 1902.6.2-build.63; MC 1902 fabric
+[02:50:10] [INIT] Loaded plugins:
+[02:50:10] [INIT] - dev.latvian.mods.kubejs.fabric.BuiltinKubeJSFabricPlugin
+[02:50:10] [INIT] - dev.ftb.mods.ftbxmodcompat.ftbquests.kubejs.KubeJSIntegration
+[02:50:10] [INIT] - dev.ftb.mods.ftbxmodcompat.ftbteams.kubejs.FTBTeamsKubeJSPlugin
+[02:50:10] [INIT] - net.impleri.itemskills.integrations.kubejs.ItemSkillsPlugin
+[02:50:10] [INIT] - dev.thestaticvoid.mi_sound_addon.compat.kubejs.MISoundAddonKubeJSPlugin
+[02:50:10] [INIT] - dev.latvian.mods.kubejs.create.KubeJSCreatePlugin
+[02:50:10] [INIT] - pie.ilikepiefoo.AdditionsPlugin
+[02:50:10] [INIT] - pie.ilikepiefoo.fabric.FabricPlugin
+[02:50:10] [INIT] - net.impleri.playerskills.integration.kubejs.PlayerSkillsPlugin
+[02:50:10] [INIT] - net.impleri.blockskills.integrations.kubejs.BlockSkillsPlugin
+[02:50:10] [INIT] - com.prunoideae.KubeJSBotaniaPlugin
+[02:50:10] [INIT] - net.impleri.fluidskills.integrations.kubejs.FluidSkillsPlugin
+[02:50:10] [INIT] - com.almostreliable.lootjs.kube.LootJSPlugin
+[02:50:10] [INIT] - com.almostreliable.ponderjs.PonderJSPlugin
+[02:50:10] [INIT] - aztech.modern_industrialization.compat.kubejs.MIKubeJSPlugin
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/fixes/quantum_fixes.js in 0.022 s
+[02:50:10] [INFO] elerion_steel_and_bones/restrictions/RoleSelector.js#1: 
 ================================================================================
 Restrictions Applier is now applying the roles to specified players.
 If the game freezes, please wait for some time, while the stages are loading.
 ================================================================================
 
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/restrictions/RoleSelector.js in 0.03 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/create_brass_fix.js in 0.014 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/fixes/hss_alloy_fixes.js in 0.003 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/fixes/yttrium_fix.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/fixes/uranium_fixes.js in 0.002 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/fixes/dissolver_missing.js in 0.003 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/modern_industrialization/assembler.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/modern_industrialization/macerator.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/modern_industrialization/mixer.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/modern_industrialization/electric_blast_furnace.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/artis_tables/materializer.js in 0.003 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/artis_tables/alchemistry_disabler.js in 0.002 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/artis_tables/quantum_armor.js in 0.003 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/artis_tables/the_goddess_table.js in 0.009 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/artis_tables/advanced_crafting_table.js in 0.008 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/artis_compression/matter_compressor.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/vanilla.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/enderium_fix.js in 0.002 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/dimensional_thread_fix.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mixed_blastproof.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/zinc_plate_fix.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/doom.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/megacells.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/magitekmechs.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/deepmoblearning.js in 0.004 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/hwg.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/ae2.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/wizards.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/chunkloader.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/morewizards.js in 0.002 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/modern_industrialization.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/lightestlamps.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/advancedgenetics.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/techreborn.js in 0.003 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/dimdoors.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/heartcanisters.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/travelersbackpack.js in 0.003 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/advancedreborn.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/bewitchmentplus.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/simplylights.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/alchemistry.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/spectrum.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/halo.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/botania.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/tungstensteel_fix.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/recipes.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/utilities/vanilla.js in 0.009 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/utilities/silent_reload.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/utilities/claim_interact_whitelist.js in 0.01 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/createaddition.js in 0.002 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/photosynthetic_chamber.js in 0.005 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/boss_crusher.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/electrolyzer.js in 0.002 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/core_drill.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/forge_hammer.js in 0.002 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/packer.js in 0.013 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/assembler.js in 0.003 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/greenhouse.js in 0.003 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/distillery.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/large_steam_macerator.js in 0.013 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/distillation_tower.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/drilling_rig.js in 0.003 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/large_chemical_reactor.js in 0.007 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/quarry.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/fusion_reactor.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/macerator.js in 0.002 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/vacuum_freezer.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/mixer.js in 0.006 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/cutting_machine.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/laser_engraver.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/mob_crusher.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/compressor.js in 0.003 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/alloy_smelter.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/chemical_reactor.js in 0.002 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/implosion_compressor.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/singularity_forge.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/blast_furnace.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/rocket_part_assembler.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/space_probe_launcher.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/pyrolyse_oven.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/heat_exchanger.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/centrifuge.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/giselle_addon.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/ae2.js in 0.006 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/wizards.js in 0.004 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/spellblade.js in 0.003 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/promenade.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/enhancedworkbenches.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/create.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/ad_astra.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/techreborn.js in 0.002 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/catwalks.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/anim_guns.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/byg.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/spectrum.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/extended_drawers.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/create/crushing.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/create/compacting.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/create/pressing.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/create/mixing.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mods/create/splashing.js in 0.0 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/statech.js in 0.001 s
-[18:31:57] [INFO] Loaded script server_scripts:statech/mi_replicatorblacklist.js in 0.001 s
-[18:31:57] [INFO] example.js#5: Hello, World! (Loaded server scripts)
-[18:31:57] [INFO] Loaded script server_scripts:example.js in 0.001 s
-[18:31:57] [INFO] Loaded 106/106 KubeJS server scripts in 0.322 s
-[18:31:57] [INFO] Scripts loaded
-[18:31:57] [INFO] Initializing recipe event...
-[18:32:06] [INFO] [minecraft:fluid] Found 74 tags, added 5 objects, removed 4 objects
-[18:32:06] [INFO] [minecraft:worldgen/biome] Found 847 tags, added 9 objects, removed 3 objects
-[18:32:07] [INFO] [minecraft:block] Found 1531 tags, added 112 objects, removed 0 objects
-[18:32:08] [INFO] [minecraft:item] Found 2357 tags, added 445 objects, removed 0 objects
-[18:32:19] [INFO] Processing recipes...
-[18:32:19] [WARN] Failed to parse recipe 'megacells:cells/standard/mana_storage_cell_256m_with_housing[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'fulleng:part_requester_terminal_from_block[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'megacells:cells/portable/portable_mana_cell_64m[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'integrated_stronghold:music_disc_sight[minecraft:crafting_shaped]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'megacells:cells/mega_mana_cell_housing[botania:terra_plate]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'megacells:cells/portable/portable_mana_cell_256m[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'megacells:cells/standard/mana_storage_cell_1m_with_housing[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'miskatonicmysteries:stonecutting/elderian_yog_mural_stonecutting[minecraft:stonecutting]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'megacells:cells/portable/portable_mana_cell_1m[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'megacells:cells/portable/portable_mana_cell_4m[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'megacells:cells/standard/mana_storage_cell_16m_with_housing[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'megacells:cells/standard/mana_storage_cell_4m_with_housing[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'megacells:cells/portable/portable_mana_cell_16m[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'lightestlamp:krypton_small_dust[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'spellbladenext:friendshipbracelet[minecraft:crafting_shaped]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [WARN] Failed to parse recipe 'megacells:cells/standard/mana_storage_cell_64m_with_housing[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
-[18:32:19] [INFO] Found 33165 recipes in 634.5 ms
-[18:32:20] [INFO] elerion_steel_and_bones/tweaks/mods/techreborn.js#8: Loaded Java class 'com.google.gson.JsonArray'
-[18:32:21] [INFO] Posted recipe events in 1.683 s
-[18:32:21] [WARN] Error parsing recipe fulleng:block_requester_terminal_from_part[minecraft:crafting_shapeless]: {"type":"minecraft:crafting_shapeless","ingredients":[{"item":"merequester:requester_terminal"}],"result":{"item":"fulleng:requester_terminal"}}: com.google.gson.JsonSyntaxException: Unknown item 'merequester:requester_terminal'
-[18:32:22] [WARN] Error parsing recipe create:milling/white_trilium[create:milling]: {"type":"create:milling","ingredients":[{"item":"regions_unexplored:white_trilium"}],"processingTime":50,"results":[{"count":2,"item":"minecraft:white_dye"}]}: com.google.gson.JsonSyntaxException: Unknown item 'regions_unexplored:white_trilium'
-[18:32:22] [WARN] Error parsing recipe create:milling/wilting_trilium[create:milling]: {"type":"create:milling","ingredients":[{"item":"regions_unexplored:wilting_trilium"}],"processingTime":50,"results":[{"count":2,"item":"minecraft:brown_dye"}]}: com.google.gson.JsonSyntaxException: Unknown item 'regions_unexplored:wilting_trilium'
-[18:32:22] [WARN] Error parsing recipe lightestlamp:krypton_dust[minecraft:crafting_shapeless]: {"type":"minecraft:crafting_shapeless","ingredients":[{"item":"lightestlamp:krypton_small_dust"},{"item":"lightestlamp:krypton_small_dust"},{"item":"lightestlamp:krypton_small_dust"},{"item":"lightestlamp:krypton_small_dust"}],"result":{"item":"lightestlamp:krypton_dust","count":1}}: com.google.gson.JsonSyntaxException: Unknown item 'lightestlamp:krypton_small_dust'
-[18:32:22] [WARN] Duplicate recipe for id elerion_blood_and_steel:molybdenum! Using last one encountered.
-[18:32:22] [WARN] You might want to check your scripts for errors.
-[18:32:22] [WARN] Duplicate recipe for id elerion_blood_and_steel:molybdenum! Using last one encountered.
-[18:32:22] [WARN] You might want to check your scripts for errors.
-[18:32:22] [WARN] Error parsing recipe artis:kjs_r0com0p868jpzy3azrtjj0le[artis:the_goddess_table_shaped]: {"type":"artis:the_goddess_table_shaped","pattern":[" AAAAAAA ","AANCDCNAA","ANLEOELNA","AJEFGFEJA","ADIGHGIDA","AKEFGFEKA","ANLIEILNA","AANMDMNAA"," AAAAAAA "],"key":{"A":{"item":"botania:elf_glass"},"C":{"item":"the_bumblezone:honey_crystal"},"D":{"item":"spirit:soul_steel_block"},"E":{"item":"spectrum:citrine_glass"},"F":{"item":"spectrum:citrine_storage_block"},"G":{"item":"botania:gaia_ingot"},"H":{"item":"minecraft:nether_star"},"I":{"item":"byg:therium_crystal_shard"},"J":{"item":"spectrum:bloodstone_block"},"K":{"item":"spectrum:azurite_block"},"L":{"item":"spellbladenext:orb_frost"},"M":{"item":"botania:terrasteel_block"},"N":{"item":"architects_palette:polished_glowstone"},"O":{"item":"spectrum:upgrade_yield"}},"catalyst":{"item":"doom:powersphere","count":1},"result":{"item":"origins:orb_of_origin","count":1}}: com.google.gson.JsonSyntaxException: Unknown item 'origins:orb_of_origin'
-[18:32:22] [WARN] Error parsing recipe artis:kjs_6bh4e3ui41irrlf344eygx9tp[artis:the_goddess_table_shaped]: {"type":"artis:the_goddess_table_shaped","pattern":[" AAAAAAA ","AACDEDCAA","ACHFGFHCA","ADFIJLFDA","AEMJKJMEA","ADFLJIFDA","ACHFGFHCA","AACDEDCAA"," AAAAAAA "],"key":{"A":{"item":"techreborn:reinforced_glass"},"C":{"item":"modern_industrialization:superconductor_plate"},"D":{"item":"modern_industrialization:hssg_plate"},"E":{"item":"modern_industrialization:superconductor_energy_input_hatch"},"F":{"item":"modern_industrialization:platinum_plate"},"G":{"item":"techreborn:energy_flow_chip"},"H":{"item":"modern_industrialization:superconductor_coil"},"I":{"item":"doom:argent_plate"},"J":{"item":"modern_industrialization:quantum_circuit"},"K":{"item":"minecraft:nether_star"},"L":{"item":"ad_astra:desh_plate"},"M":{"item":"modern_industrialization:electrum_plate"}},"catalyst":{"item":"doom:powersphere","count":1},"result":{"item":"origins:orb_of_origin","count":1}}: com.google.gson.JsonSyntaxException: Unknown item 'origins:orb_of_origin'
-[18:32:22] [WARN] Error parsing recipe statech:modern_industrialization/packer/large_steam_furnace[modern_industrialization:packer]: {"type":"modern_industrialization:packer","eu":4,"duration":200,"item_inputs":[{"amount":1,"item":"minecraft:furnace"},{"amount":7,"item":"minecraft:bricks"},{"amount":1,"item":"modern_industrialization:coke"}],"item_outputs":[{"amount":1,"item":"modern_industrialization:large_steam_furnace"}]}: java.lang.IllegalArgumentException: Item modern_industrialization:large_steam_furnace does not exist.
-[18:32:22] [WARN] Error parsing recipe statech:modern_industrialization/assembler/mega_smelter[modern_industrialization:assembler]: {"type":"modern_industrialization:assembler","eu":8,"duration":200,"item_inputs":[{"amount":4,"item":"modern_industrialization:cupronickel_wire_magnetic"},{"amount":2,"item":"modern_industrialization:electronic_circuit"},{"amount":2,"item":"modern_industrialization:electric_furnace"},{"amount":1,"item":"modern_industrialization:advanced_machine_hull"}],"item_outputs":[{"amount":1,"item":"modern_industrialization:mega_smelter"}]}: java.lang.IllegalArgumentException: Item modern_industrialization:mega_smelter does not exist.
-[18:32:22] [WARN] Duplicate recipe for id statech:modern_industrialization/assembler/standard_handgun_cartridge! Using last one encountered.
-[18:32:22] [WARN] You might want to check your scripts for errors.
-[18:32:22] [WARN] Error parsing recipe spectrum:kjs_42fxj9ia5b1hm51ro66pj0d4a[spectrum:pedestal]: {"id":"statech:spectrum/magic_diamond","type":"spectrum:pedestal","time":600,"tier":"simple","cyan":8,"magenta":8,"yellow":8,"white":0,"black":0,"experience":10,"pattern":["QSA","CDC","TSQ"],"key":{"Q":{"item":"spectrum:quitoxic_powder"},"S":{"item":"spectrum:shimmerstone_gem"},"A":{"item":"spectrum:amethyst_powder"},"T":{"item":"spectrum:topaz_powder"},"C":{"item":"spectrum:citrine_powder"},"D":{"item":"minecraft:diamond"}},"result":{"item":"kubejs:magic_diamond","count":1},"required_advancement":["spectrum:collect_quitoxic_reeds","spectrum:collect_shimmerstone"]}: com.google.gson.JsonSyntaxException: Unknown item 'kubejs:magic_diamond'
-[18:32:22] [INFO] Added 1884 recipes, removed 982 recipes, modified 0 recipes, with 9 failed recipes in 734.6 ms
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/restrictions/RoleSelector.js in 0.021 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/create_brass_fix.js in 0.011 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/fixes/hss_alloy_fixes.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/fixes/yttrium_fix.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/fixes/uranium_fixes.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/fixes/dissolver_missing.js in 0.003 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/modern_industrialization/assembler.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/modern_industrialization/macerator.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/modern_industrialization/mixer.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/modern_industrialization/electric_blast_furnace.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/artis_tables/materializer.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/artis_tables/alchemistry_disabler.js in 0.003 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/artis_tables/quantum_armor.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/artis_tables/the_goddess_table.js in 0.007 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/artis_tables/advanced_crafting_table.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/endgame/artis_compression/matter_compressor.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/vanilla.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/enderium_fix.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/dimensional_thread_fix.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mixed_blastproof.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/zinc_plate_fix.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/doom.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/megacells.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/magitekmechs.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/deepmoblearning.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/hwg.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/ae2.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/wizards.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/chunkloader.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/morewizards.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/modern_industrialization.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/lightestlamps.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/advancedgenetics.js in 0.003 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/techreborn.js in 0.003 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/dimdoors.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/heartcanisters.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/travelersbackpack.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/advancedreborn.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/bewitchmentplus.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/simplylights.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/alchemistry.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/spectrum.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/halo.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/mods/botania.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/tungstensteel_fix.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:elerion_steel_and_bones/tweaks/recipes.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/utilities/vanilla.js in 0.01 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/utilities/silent_reload.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/utilities/claim_interact_whitelist.js in 0.008 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/createaddition.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/photosynthetic_chamber.js in 0.006 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/boss_crusher.js in 0.003 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/electrolyzer.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/core_drill.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/forge_hammer.js in 0.004 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/packer.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/assembler.js in 0.003 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/greenhouse.js in 0.008 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/distillery.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/large_steam_macerator.js in 0.015 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/distillation_tower.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/drilling_rig.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/large_chemical_reactor.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/quarry.js in 0.003 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/fusion_reactor.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/macerator.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/vacuum_freezer.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/mixer.js in 0.006 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/cutting_machine.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/laser_engraver.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/mob_crusher.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/compressor.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/alloy_smelter.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/chemical_reactor.js in 0.009 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/implosion_compressor.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/singularity_forge.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/blast_furnace.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/rocket_part_assembler.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/space_probe_launcher.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/pyrolyse_oven.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/heat_exchanger.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization/centrifuge.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/giselle_addon.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/ae2.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/wizards.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/spellblade.js in 0.003 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/promenade.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/enhancedworkbenches.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/create.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/modern_industrialization.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/ad_astra.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/techreborn.js in 0.006 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/catwalks.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/anim_guns.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/byg.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/spectrum.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/extended_drawers.js in 0.002 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/create/crushing.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/create/compacting.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/create/pressing.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/create/mixing.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mods/create/splashing.js in 0.0 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/statech.js in 0.001 s
+[02:50:10] [INFO] Loaded script server_scripts:statech/mi_replicatorblacklist.js in 0.001 s
+[02:50:10] [INFO] example.js#5: Hello, World! (Loaded server scripts)
+[02:50:10] [INFO] Loaded script server_scripts:example.js in 0.0 s
+[02:50:10] [INFO] Loaded 106/106 KubeJS server scripts in 0.286 s
+[02:50:10] [INFO] Scripts loaded
+[02:50:10] [INFO] Initializing recipe event...
+[02:50:19] [INFO] [minecraft:fluid] Found 74 tags, added 5 objects, removed 4 objects
+[02:50:19] [INFO] [minecraft:worldgen/biome] Found 847 tags, added 9 objects, removed 3 objects
+[02:50:20] [INFO] [minecraft:block] Found 1531 tags, added 112 objects, removed 0 objects
+[02:50:20] [INFO] [minecraft:item] Found 2357 tags, added 445 objects, removed 0 objects
+[02:50:29] [INFO] Processing recipes...
+[02:50:29] [WARN] Failed to parse recipe 'megacells:cells/standard/mana_storage_cell_256m_with_housing[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'fulleng:part_requester_terminal_from_block[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'megacells:cells/portable/portable_mana_cell_64m[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'integrated_stronghold:music_disc_sight[minecraft:crafting_shaped]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'megacells:cells/mega_mana_cell_housing[botania:terra_plate]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'megacells:cells/portable/portable_mana_cell_256m[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'megacells:cells/standard/mana_storage_cell_1m_with_housing[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'miskatonicmysteries:stonecutting/elderian_yog_mural_stonecutting[minecraft:stonecutting]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'megacells:cells/portable/portable_mana_cell_1m[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'megacells:cells/portable/portable_mana_cell_4m[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'megacells:cells/standard/mana_storage_cell_16m_with_housing[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'megacells:cells/standard/mana_storage_cell_4m_with_housing[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'megacells:cells/portable/portable_mana_cell_16m[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'lightestlamp:krypton_small_dust[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'spellbladenext:friendshipbracelet[minecraft:crafting_shaped]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [WARN] Failed to parse recipe 'megacells:cells/standard/mana_storage_cell_64m_with_housing[minecraft:crafting_shapeless]'! Falling back to vanilla: ItemStack 'result' can't be empty!
+[02:50:29] [INFO] Found 33165 recipes in 569.7 ms
+[02:50:29] [INFO] elerion_steel_and_bones/tweaks/mods/techreborn.js#8: Loaded Java class 'com.google.gson.JsonArray'
+[02:50:31] [INFO] Posted recipe events in 1.824 s
+[02:50:31] [WARN] Error parsing recipe fulleng:block_requester_terminal_from_part[minecraft:crafting_shapeless]: {"type":"minecraft:crafting_shapeless","ingredients":[{"item":"merequester:requester_terminal"}],"result":{"item":"fulleng:requester_terminal"}}: com.google.gson.JsonSyntaxException: Unknown item 'merequester:requester_terminal'
+[02:50:31] [WARN] Error parsing recipe create:milling/wilting_trilium[create:milling]: {"type":"create:milling","ingredients":[{"item":"regions_unexplored:wilting_trilium"}],"processingTime":50,"results":[{"count":2,"item":"minecraft:brown_dye"}]}: com.google.gson.JsonSyntaxException: Unknown item 'regions_unexplored:wilting_trilium'
+[02:50:32] [WARN] Error parsing recipe create:milling/white_trilium[create:milling]: {"type":"create:milling","ingredients":[{"item":"regions_unexplored:white_trilium"}],"processingTime":50,"results":[{"count":2,"item":"minecraft:white_dye"}]}: com.google.gson.JsonSyntaxException: Unknown item 'regions_unexplored:white_trilium'
+[02:50:32] [WARN] Error parsing recipe lightestlamp:krypton_dust[minecraft:crafting_shapeless]: {"type":"minecraft:crafting_shapeless","ingredients":[{"item":"lightestlamp:krypton_small_dust"},{"item":"lightestlamp:krypton_small_dust"},{"item":"lightestlamp:krypton_small_dust"},{"item":"lightestlamp:krypton_small_dust"}],"result":{"item":"lightestlamp:krypton_dust","count":1}}: com.google.gson.JsonSyntaxException: Unknown item 'lightestlamp:krypton_small_dust'
+[02:50:32] [WARN] Duplicate recipe for id elerion_blood_and_steel:molybdenum! Using last one encountered.
+[02:50:32] [WARN] You might want to check your scripts for errors.
+[02:50:32] [WARN] Duplicate recipe for id elerion_blood_and_steel:molybdenum! Using last one encountered.
+[02:50:32] [WARN] You might want to check your scripts for errors.
+[02:50:32] [WARN] Error parsing recipe artis:kjs_r0com0p868jpzy3azrtjj0le[artis:the_goddess_table_shaped]: {"type":"artis:the_goddess_table_shaped","pattern":[" AAAAAAA ","AANCDCNAA","ANLEOELNA","AJEFGFEJA","ADIGHGIDA","AKEFGFEKA","ANLIEILNA","AANMDMNAA"," AAAAAAA "],"key":{"A":{"item":"botania:elf_glass"},"C":{"item":"the_bumblezone:honey_crystal"},"D":{"item":"spirit:soul_steel_block"},"E":{"item":"spectrum:citrine_glass"},"F":{"item":"spectrum:citrine_storage_block"},"G":{"item":"botania:gaia_ingot"},"H":{"item":"minecraft:nether_star"},"I":{"item":"byg:therium_crystal_shard"},"J":{"item":"spectrum:bloodstone_block"},"K":{"item":"spectrum:azurite_block"},"L":{"item":"spellbladenext:orb_frost"},"M":{"item":"botania:terrasteel_block"},"N":{"item":"architects_palette:polished_glowstone"},"O":{"item":"spectrum:upgrade_yield"}},"catalyst":{"item":"doom:powersphere","count":1},"result":{"item":"origins:orb_of_origin","count":1}}: com.google.gson.JsonSyntaxException: Unknown item 'origins:orb_of_origin'
+[02:50:32] [WARN] Error parsing recipe artis:kjs_6bh4e3ui41irrlf344eygx9tp[artis:the_goddess_table_shaped]: {"type":"artis:the_goddess_table_shaped","pattern":[" AAAAAAA ","AACDEDCAA","ACHFGFHCA","ADFIJLFDA","AEMJKJMEA","ADFLJIFDA","ACHFGFHCA","AACDEDCAA"," AAAAAAA "],"key":{"A":{"item":"techreborn:reinforced_glass"},"C":{"item":"modern_industrialization:superconductor_plate"},"D":{"item":"modern_industrialization:hssg_plate"},"E":{"item":"modern_industrialization:superconductor_energy_input_hatch"},"F":{"item":"modern_industrialization:platinum_plate"},"G":{"item":"techreborn:energy_flow_chip"},"H":{"item":"modern_industrialization:superconductor_coil"},"I":{"item":"doom:argent_plate"},"J":{"item":"modern_industrialization:quantum_circuit"},"K":{"item":"minecraft:nether_star"},"L":{"item":"ad_astra:desh_plate"},"M":{"item":"modern_industrialization:electrum_plate"}},"catalyst":{"item":"doom:powersphere","count":1},"result":{"item":"origins:orb_of_origin","count":1}}: com.google.gson.JsonSyntaxException: Unknown item 'origins:orb_of_origin'
+[02:50:32] [WARN] Error parsing recipe statech:modern_industrialization/packer/large_steam_furnace[modern_industrialization:packer]: {"type":"modern_industrialization:packer","eu":4,"duration":200,"item_inputs":[{"amount":1,"item":"minecraft:furnace"},{"amount":7,"item":"minecraft:bricks"},{"amount":1,"item":"modern_industrialization:coke"}],"item_outputs":[{"amount":1,"item":"modern_industrialization:large_steam_furnace"}]}: java.lang.IllegalArgumentException: Item modern_industrialization:large_steam_furnace does not exist.
+[02:50:32] [WARN] Error parsing recipe statech:modern_industrialization/assembler/mega_smelter[modern_industrialization:assembler]: {"type":"modern_industrialization:assembler","eu":8,"duration":200,"item_inputs":[{"amount":4,"item":"modern_industrialization:cupronickel_wire_magnetic"},{"amount":2,"item":"modern_industrialization:electronic_circuit"},{"amount":2,"item":"modern_industrialization:electric_furnace"},{"amount":1,"item":"modern_industrialization:advanced_machine_hull"}],"item_outputs":[{"amount":1,"item":"modern_industrialization:mega_smelter"}]}: java.lang.IllegalArgumentException: Item modern_industrialization:mega_smelter does not exist.
+[02:50:32] [WARN] Duplicate recipe for id statech:modern_industrialization/assembler/standard_handgun_cartridge! Using last one encountered.
+[02:50:32] [WARN] You might want to check your scripts for errors.
+[02:50:32] [WARN] Error parsing recipe spectrum:kjs_42fxj9ia5b1hm51ro66pj0d4a[spectrum:pedestal]: {"id":"statech:spectrum/magic_diamond","type":"spectrum:pedestal","time":600,"tier":"simple","cyan":8,"magenta":8,"yellow":8,"white":0,"black":0,"experience":10,"pattern":["QSA","CDC","TSQ"],"key":{"Q":{"item":"spectrum:quitoxic_powder"},"S":{"item":"spectrum:shimmerstone_gem"},"A":{"item":"spectrum:amethyst_powder"},"T":{"item":"spectrum:topaz_powder"},"C":{"item":"spectrum:citrine_powder"},"D":{"item":"minecraft:diamond"}},"result":{"item":"kubejs:magic_diamond","count":1},"required_advancement":["spectrum:collect_quitoxic_reeds","spectrum:collect_shimmerstone"]}: com.google.gson.JsonSyntaxException: Unknown item 'kubejs:magic_diamond'
+[02:50:32] [INFO] Added 1884 recipes, removed 982 recipes, modified 0 recipes, with 9 failed recipes in 668.7 ms
